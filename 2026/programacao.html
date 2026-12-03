@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Programação científica · Acervo da XX JARGUS 2026</title>
+<link rel="canonical" href="https://jorgetelles195.github.io/jargus-acervo/2026/programacao.html">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fa;color:#202632;font:16px/1.5 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:24px}header{background:#18253d;color:white;border-radius:18px;padding:28px}h1{font-size:32px;margin:4px 0}header p{margin:6px 0}.tag{color:#ffda66;font-size:13px;font-weight:750;letter-spacing:1px}.controls{margin:22px 0;background:white;padding:18px;border:1px solid #e1e5ec;border-radius:14px}.days{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}button,select,input{font:inherit;border:1px solid #cdd4df;border-radius:9px;padding:11px;background:white;color:#202632}button{cursor:pointer}button.active{background:#18253d;color:white;border-color:#18253d}.search{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,210px);gap:10px}input{min-width:0;width:100%}.favfilter{display:flex;align-items:center;gap:8px;margin-top:13px}.favfilter input{width:auto}#count{font-size:14px;color:#626c7d;margin:12px 0}h2{margin:28px 0 12px;font-size:22px}.card{display:grid;grid-template-columns:78px minmax(0,1fr) 44px;gap:14px;background:white;border:1px solid #e0e5ed;border-radius:12px;padding:18px;margin:10px 0}.card.coord{background:#eaf0f8;border-left:4px solid #425f91}.time{font-weight:750;font-variant-numeric:tabular-nums}.kind{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#687386}.title{font-weight:650;font-size:18px;margin:3px 0}.person{color:#4d596c}.mesa{font-size:12px;color:#697386}.star{padding:3px;min-height:38px;align-self:start;font-size:24px;border:0;color:#8b6410}.foot{font-size:13px;color:#697386;margin-top:22px}a{color:#315c99}.empty{padding:30px;background:white;border-radius:12px}@media(max-width:560px){main{padding:12px}header{padding:20px}h1{font-size:27px}.search{grid-template-columns:minmax(0,1fr)}.card{grid-template-columns:55px minmax(0,1fr) 36px;padding:13px;gap:9px}.title{font-size:16px}.days button{font-size:14px;padding:9px}}@media print{.controls,.star{display:none}body{background:white}.card{break-inside:avoid}header{background:white;color:black}.tag{color:#333}}
+#printout{display:none}.export{border-top:1px solid #e1e5ec;margin-top:16px;padding-top:12px}.export strong{display:block;margin-bottom:8px}.export button:disabled{opacity:.55;cursor:default}.export .foot{margin:4px 0}
+@media print{@page{size:A4;margin:14mm}body{background:#fff;color:#18253d;font:10pt/1.3 system-ui,sans-serif}main{display:none!important}#printout{display:block}#printout h1{font-size:20pt;margin:0 0 4mm}#printout p{margin:1mm 0}#printout h2{font-size:13pt;margin:5mm 0 2mm;break-after:avoid}#printout table{width:100%;border-collapse:collapse}#printout thead{display:table-header-group}#printout tr{break-inside:avoid}#printout td,#printout th{border-bottom:1px solid #cbd3df;padding:2mm;text-align:left;vertical-align:top}#printout td:first-child{width:18mm;white-space:nowrap}#printout small{display:block;color:#465266}}
+/* Keep the document itself as the scroll surface, including when a search field has focus. */
+main{padding-bottom:calc(5rem + env(safe-area-inset-bottom, 0px))}
+.search input,.search select{width:100%;min-width:0;max-width:100%;font-size:16px}
+.card>div:nth-child(2){overflow-wrap:anywhere}
+.return,.top-link{display:inline-block;border-radius:9px;text-decoration:none;font-weight:650}
+.return{margin-top:10px;padding:8px 11px;color:white;border:1px solid #a8b8d0}
+.return:hover{background:#253757}
+.top-link{position:fixed;z-index:1;right:calc(12px + env(safe-area-inset-right, 0px));bottom:calc(12px + env(safe-area-inset-bottom, 0px));padding:10px 14px;background:#18253d;color:white;border:1px solid #d8dfeb;box-shadow:0 3px 12px #18253d33}
+.return:focus-visible,.top-link:focus-visible{outline:2px solid #d4a324;outline-offset:3px}
+@media(max-width:560px){
+ main{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
+ .controls{padding:14px}
+}
+@media(max-width:350px){.card{grid-template-columns:48px minmax(0,1fr) 34px;gap:6px;padding:10px}}
+@media print{.top-link,.return{display:none!important}}
+</style>
+</head>
+<body>
+<main id="topo" tabindex="-1"><header><div class="tag">ACERVO DA XX JARGUS 2026</div><h1>Programação científica</h1><p>27 e 28 de novembro · Porto Alegre/RS · Sala única</p><a class="return" href="https://www.jargus.com.br">← Voltar ao site da JARGUS</a></header><section class="controls" aria-label="Filtros"><div class="days"><button class="active" data-day="">Todos os dias</button><button data-day="27">Sexta · 27/11</button><button data-day="28">Sábado · 28/11</button></div><div class="search"><input id="q" type="search" enterkeyhint="search" aria-label="Buscar tema ou participante" placeholder="Buscar tema ou participante…"><select id="kind" aria-label="Tipo de atividade"><option value="">Todas as atividades</option></select></div><label class="favfilter"><input type="checkbox" id="only"> Mostrar minha programação ★</label><button id="clear" style="margin-top:12px">Limpar filtros</button><p class="foot" id="storage">Marque a estrela para guardar favoritos neste navegador e aparelho.</p><div class="export" role="group" aria-label="Imprimir ou salvar em PDF"><strong>Baixar PDF para salvar ou imprimir</strong><div class="days"><button type="button" data-export="all">Completa</button><button type="button" data-export="27">Sexta · 27/11</button><button type="button" data-export="28">Sábado · 28/11</button><button type="button" data-export="mine" id="printMine" disabled>Minha programação ★</button></div><p class="foot" id="printHint">Marque estrelas nas atividades para baixar sua seleção.</p></div></section><div id="count" aria-live="polite"></div><div id="list"></div><p class="foot">Fonte: programação fornecida pela organização. Horários sem indicação no arquivo aparecem como “—”. Coordenações são exibidas como cabeçalhos de mesa; não representam uma palestra adicional.</p></main>
+<a class="top-link" href="#topo">↑ Voltar ao topo</a><section id="printout" aria-hidden="true"></section><script>
+const data=[{"id": 0, "day": "27", "time": "08:00", "kind": "Hands-on", "title": "US de região inguinal e tireoide", "person": "Fernando Mauad", "mesa": ""}, {"id": 1, "day": "27", "time": "10:00", "kind": "Intervalo", "title": "Coffee-break e visitação à FINUS", "person": "", "mesa": ""}, {"id": 2, "day": "27", "time": "10:30", "kind": "Hands-on", "title": "Procedimentos invasivos em medicina fetal", "person": "Alexandre Rocha", "mesa": ""}, {"id": 3, "day": "27", "time": "12:30", "kind": "Intervalo", "title": "Almoço", "person": "", "mesa": ""}, {"id": 4, "day": "27", "time": "13:30", "kind": "Abertura", "title": "Abertura oficial", "person": "Comissão organizadora", "mesa": ""}, {"id": 5, "day": "27", "time": "", "kind": "Coordenador", "title": "Mesa 1 — US geral", "person": "Paulo Paim Fernandes", "mesa": "Mesa 1 — US geral"}, {"id": 6, "day": "27", "time": "14:00", "kind": "Palestra", "title": "Hérnia inguinal: como eu faço e casos raros", "person": "Fernando Mauad", "mesa": "Mesa 1 — US geral"}, {"id": 7, "day": "27", "time": "14:15", "kind": "Palestra", "title": "Parede abdominal: US para cirurgia plástica", "person": "Fernando Mauad", "mesa": "Mesa 1 — US geral"}, {"id": 8, "day": "27", "time": "14:30", "kind": "Palestra", "title": "Vascularização Miometrial Amentada pós evento obstétrico. Diagnóstico e manejo", "person": "Pedro Pires", "mesa": "Mesa 1 — US geral"}, {"id": 9, "day": "27", "time": "14:45", "kind": "Palestra", "title": "US do Fígado - Morfologia e Segmentação", "person": "Leticia Maffazzioli", "mesa": "Mesa 1 — US geral"}, {"id": 10, "day": "27", "time": "15:00", "kind": "Discussão", "title": "Comentários e discussão com os palestrantes", "person": "Fernando Martins", "mesa": "Mesa 1 — US geral"}, {"id": 11, "day": "27", "time": "15:30", "kind": "Conferência", "title": "Coração fetal sem medo em 5 planos", "person": "Heverton Petersen", "mesa": ""}, {"id": 12, "day": "27", "time": "16:00", "kind": "Intervalo", "title": "Coffee-break e visitação à FINUS", "person": "", "mesa": ""}, {"id": 13, "day": "27", "time": "", "kind": "Coordenador", "title": "Mesa 2 — Dicas práticas", "person": "André Cunha", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 14, "day": "27", "time": "16:30", "kind": "Palestra", "title": "Dicas práticas em ecógrafos e otimização dos exames", "person": "Fernando Mauad", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 15, "day": "27", "time": "16:45", "kind": "Palestra", "title": "Dicas práticas no Rastreio de I Trimestre", "person": "Heverton Petersen", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 16, "day": "27", "time": "17:00", "kind": "Palestra", "title": "Dicas práticas no Doppler Materno-Fetal", "person": "Francisco Gallarretta", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 17, "day": "27", "time": "17:15", "kind": "Palestra", "title": "Dicas práticas em Avaliação de Morfologia Fetal", "person": "Vicente Monteggia", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 18, "day": "27", "time": "17:30", "kind": "Palestra", "title": "Dicas práticas em Calculadoras Obstétricas e Laudos", "person": "Jorge Telles", "mesa": "Mesa 2 — Dicas práticas"}, {"id": 19, "day": "28", "time": "", "kind": "Coordenador", "title": "Mesa 3 — Ginecologia e mama", "person": "Rafael Peters", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 20, "day": "28", "time": "08:00", "kind": "Palestra", "title": "Mapeamento da endometriose profunda", "person": "Paulo Fagundes", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 21, "day": "28", "time": "08:15", "kind": "Palestra", "title": "Descomplicando o diagnóstico na DIP", "person": "Fernando Mauad", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 22, "day": "28", "time": "08:30", "kind": "Palestra", "title": "HyCoSy: tudo o que você precisa saber", "person": "Felipe Bassols", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 23, "day": "28", "time": "08:45", "kind": "Palestra", "title": "Avaliação de lesões não nodulares da mama", "person": "Morgana Pacheco", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 24, "day": "28", "time": "09:00", "kind": "Discussão", "title": "Comentários e discussão com os palestrantes", "person": "Carlos Roberto Maia", "mesa": "Mesa 3 — Ginecologia e mama"}, {"id": 25, "day": "28", "time": "09:30", "kind": "Conferência", "title": "Medicina fetal e cirurgia fetal", "person": "Rodrigo Ruano", "mesa": ""}, {"id": 26, "day": "28", "time": "10:00", "kind": "Intervalo", "title": "Coffee-break e visitação à FINUS", "person": "", "mesa": ""}, {"id": 27, "day": "28", "time": "", "kind": "Coordenador", "title": "Mesa 4 — Medicina fetal", "person": "Gisele Calai", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 28, "day": "28", "time": "10:30", "kind": "Palestra", "title": "Como analisar a fossa posterior no primeiro trimestre", "person": "Heverton Petersen", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 29, "day": "28", "time": "10:45", "kind": "Palestra", "title": "Ducto venoso na prática", "person": "Tatiane Fogaça", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 30, "day": "28", "time": "11:00", "kind": "Palestra", "title": "Colo uterino: pitfalls", "person": "Heverton Petersen", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 31, "day": "28", "time": "11:15", "kind": "Palestra", "title": "Doppler na Restrição de Crescimento", "person": "Francisco Gallarreta", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 32, "day": "28", "time": "11:30", "kind": "Discussão", "title": "Comentários e discussão com os palestrantes", "person": "Pedro Pires", "mesa": "Mesa 4 — Medicina fetal"}, {"id": 33, "day": "28", "time": "12:00", "kind": "Casos Clínicos", "title": "SNC e face fetal: avaliação prática e casos desafiadores", "person": "Vicente Monteggia", "mesa": ""}, {"id": 34, "day": "28", "time": "12:30", "kind": "Encerramento", "title": "Encerramento oficial", "person": "Comissão organizadora", "mesa": ""}];let day='',favorites=new Set;try{favorites=new Set(JSON.parse(localStorage.getItem('jargus2026favorites')||'[]'))}catch(e){document.getElementById('storage').textContent='Favoritos disponíveis durante esta visita; o navegador não permitiu salvamento local.'}const $=id=>document.getElementById(id), norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();for(const k of [...new Set(data.map(x=>x.kind))]){const o=document.createElement('option');o.value=k;o.textContent=k;$('kind').append(o)}function render(){updatePrintButton();const q=norm($('q').value);const rows=data.filter(x=>(!day||x.day===day)&&(!$('kind').value||x.kind===$('kind').value)&&(!$('only').checked||favorites.has(x.id))&&(!q||norm(x.title+' '+x.person+' '+x.kind+' '+x.mesa).includes(q)));$('count').textContent=rows.length+' itens exibidos';$('list').replaceChildren();let prev='';for(const x of rows){if(prev!==x.day){const h=document.createElement('h2');h.textContent=x.day==='27'?'Sexta-feira · 27 de novembro':'Sábado · 28 de novembro';$('list').append(h);prev=x.day}const c=document.createElement('article');c.className='card'+(x.kind==='Coordenador'?' coord':'');const t=document.createElement('div');t.className='time';t.textContent=x.time||'—';const b=document.createElement('div');for(const [cl,txt] of [['kind',x.kind],['mesa',x.kind==='Coordenador'?'':x.mesa],['title',x.title],['person',(x.kind==='Coordenador'?'Coordenação: ':x.kind==='Discussão'?'Participante: ':'')+x.person]]){if(txt){const e=document.createElement('div');e.className=cl;e.textContent=txt;b.append(e)}}const s=document.createElement('button');s.className='star';s.textContent=favorites.has(x.id)?'★':'☆';s.setAttribute('aria-label','Favoritar '+x.title);s.setAttribute('aria-pressed',favorites.has(x.id));s.onclick=()=>{favorites.has(x.id)?favorites.delete(x.id):favorites.add(x.id);try{localStorage.setItem('jargus2026favorites',JSON.stringify([...favorites]))}catch(e){$('storage').textContent='Favoritos mantidos somente durante esta visita.'}render()};c.append(t,b,s);$('list').append(c)}if(!rows.length){const e=document.createElement('p');e.className='empty';e.textContent='Nenhuma atividade encontrada. Experimente limpar os filtros.';$('list').append(e)}}document.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{day=b.dataset.day;document.querySelectorAll('[data-day]').forEach(a=>a.classList.toggle('active',a===b));render()});$('q').oninput=render;$('kind').onchange=render;$('only').onchange=render;$('clear').onclick=()=>{day='';$('q').value='';$('kind').value='';$('only').checked=false;document.querySelectorAll('[data-day]').forEach(b=>b.classList.toggle('active',b.dataset.day===''));render()};render();
+
+function updatePrintButton(){
+ const n=data.filter(x=>favorites.has(x.id)).length;
+ $('printMine').disabled=!n;
+ $('printHint').textContent=n?'Minha programação reúne '+n+' '+(n===1?'item marcado':'itens marcados')+' nos dois dias.':'Marque estrelas nas atividades para baixar sua seleção.';
+}
+function preparePrint(mode){
+ const rows=data.filter(x=>mode==='all'||(mode==='mine'?favorites.has(x.id):x.day===mode));
+ const root=$('printout');root.replaceChildren();
+ function add(parent,tag,label){const e=document.createElement(tag);if(label)e.textContent=label;parent.append(e);return e}
+ add(root,'h1',mode==='mine'?'Minha programação — XX JARGUS 2026':'Programação científica — XX JARGUS 2026');
+ add(root,'p','27 e 28 de novembro de 2026 · Porto Alegre/RS · Sala única');
+ add(root,'p','Acervo da XX JARGUS 2026');
+ for(const d of ['27','28']){
+  const group=rows.filter(x=>x.day===d);if(!group.length)continue;
+  add(root,'h2',d==='27'?'Sexta-feira · 27 de novembro':'Sábado · 28 de novembro');
+  const table=add(root,'table'), head=add(add(table,'thead'),'tr');
+  add(head,'th','Horário').scope='col';add(head,'th','Atividade').scope='col';
+  const body=add(table,'tbody');
+  for(const x of group){
+   const row=add(body,'tr');add(row,'td',x.time||'—');
+   const cell=add(row,'td');add(cell,'strong',x.title);
+   add(cell,'small',x.kind+(x.mesa&&x.kind!=='Coordenador'?' · '+x.mesa:''));
+   if(x.person)add(cell,'div',(x.kind==='Coordenador'?'Coordenação: ':x.kind==='Discussão'?'Participante: ':'')+x.person);
+  }
+ }
+ return rows.length;
+}
+
+function makePDF(mode){
+ const rows=data.filter(x=>mode==='all'||(mode==='mine'?favorites.has(x.id):x.day===mode));
+ if(!rows.length)return;
+ const labels={all:'Programação completa',27:'Programação de sexta-feira',28:'Programação de sábado',mine:'Minha programação'};
+ const pages=[]; let stream,y;
+ const hex=t=>Array.from(t,c=>{const n=c.charCodeAt(0);return (n<=255?n:({'–':150,'—':151,'“':147,'”':148,'’':146,'…':133}[c]||63)).toString(16).padStart(2,'0')}).join('');
+ function line(t,x,y,size=10,bold=false){stream+='BT /'+(bold?'B':'R')+' '+size+' Tf 1 0 0 1 '+x+' '+y+' Tm <'+hex(t)+'> Tj ET\n'}
+ function page(){
+  stream='0.09 0.15 0.24 rg\n';pages.push('');y=795;
+  line('XX JARGUS 2026',40,y,21,true);line(labels[mode],40,y-24,15,true);
+  line('27 e 28 de novembro de 2026 · Porto Alegre/RS · Sala única',40,y-43);
+  line('Acervo da XX JARGUS 2026',40,y-59,9);
+  line('www.jargus.com.br',40,28,9);line(String(pages.length),545,28,9);
+  y-=90;
+ }
+ const wrap=t=>t.match(/.{1,76}(?:\s|$)|\S{1,76}/gu)?.map(x=>x.trim()).filter(Boolean)||[];
+ let day='';
+ page();
+ for(const x of rows){
+  const lines=[...wrap(x.title).map(t=>[t,true]),...wrap(x.kind+(x.mesa&&x.kind!=='Coordenador'?' · '+x.mesa:'')).map(t=>[t,false]),...wrap(x.person?(x.kind==='Coordenador'?'Coordenação: ':'')+x.person:'').map(t=>[t,false])];
+  if(y<55+13*lines.length+25){pages[pages.length-1]=stream;page();day=''}
+  if(day!==x.day){day=x.day;line(day==='27'?'Sexta-feira · 27 de novembro':'Sábado · 28 de novembro',40,y,13,true);y-=23}
+  line(x.time||'—',40,y,10,true);
+  for(const [t,b] of lines){line(t,99,y,10,b);y-=13}
+  stream+='0.83 0.86 0.90 RG 40 '+(y+4)+' m 555 '+(y+4)+' l S\n';y-=10;
+ }
+ pages[pages.length-1]=stream;
+ const obj=['<< /Type /Catalog /Pages 2 0 R >>',
+  '<< /Type /Pages /Count '+pages.length+' /Kids ['+pages.map((_,i)=>(5+i*2)+' 0 R').join(' ')+'] >>',
+  '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>',
+  '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
+ pages.forEach((st,i)=>obj.push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents '+(6+i*2)+' 0 R >>','<< /Length '+st.length+' >>\nstream\n'+st+'endstream'));
+ let pdf='%PDF-1.4\n';const offsets=[];
+ obj.forEach((o,i)=>{offsets.push(pdf.length);pdf+=(i+1)+' 0 obj\n'+o+'\nendobj\n'});
+ const start=pdf.length;
+ return pdf+'xref\n0 '+(obj.length+1)+'\n0000000000 65535 f \n'+offsets.map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<< /Size '+(obj.length+1)+' /Root 1 0 R >>\nstartxref\n'+start+'\n%%EOF\n';
+}
+document.querySelectorAll('[data-export]').forEach(button=>button.onclick=()=>{
+ const mode=button.dataset.export;
+ const pdf=makePDF(mode);if(!pdf)return;
+ const url=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));
+ const a=document.createElement('a');
+ a.href=url;a.download='JARGUS_2026_'+({all:'Programacao_Completa',27:'Sexta',28:'Sabado',mine:'Minha_Programacao'}[mode])+'.pdf';
+ document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),60000);
+});
+preparePrint('all');
+</script>
+</body>
+</html>

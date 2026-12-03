@@ -1,0 +1,2878 @@
+{
+  "evento": "XX JARGUS 2026",
+  "total": 359,
+  "fotografias": [
+    {
+      "id": "L1-F001",
+      "acervo": 1,
+      "nome_original": "0324c777-19dc-404b-bdc4-1ac8e42b65a3.jpeg",
+      "foto": "fotos/L1-F001.jpg",
+      "miniatura": "miniaturas/L1-F001.jpg",
+      "data_registro": "2026-11-27T19:11:17-03:00"
+    },
+    {
+      "id": "L1-F002",
+      "acervo": 1,
+      "nome_original": "03973d67-a86f-4366-abed-04371b9d28e3.jpeg",
+      "foto": "fotos/L1-F002.jpg",
+      "miniatura": "miniaturas/L1-F002.jpg",
+      "data_registro": "2026-11-30T15:42:47-03:00"
+    },
+    {
+      "id": "L1-F003",
+      "acervo": 1,
+      "nome_original": "05dbea6b-dd0e-4061-99e4-353395f1d53c.jpeg",
+      "foto": "fotos/L1-F003.jpg",
+      "miniatura": "miniaturas/L1-F003.jpg",
+      "data_registro": "2026-11-30T15:43:12-03:00"
+    },
+    {
+      "id": "L1-F005",
+      "acervo": 1,
+      "nome_original": "074a8ac9-cf9c-4928-9925-c099585125ff.jpeg",
+      "foto": "fotos/L1-F005.jpg",
+      "miniatura": "miniaturas/L1-F005.jpg",
+      "data_registro": "2026-11-30T15:43:13-03:00"
+    },
+    {
+      "id": "L1-F006",
+      "acervo": 1,
+      "nome_original": "0eff5bf2-c18b-4df3-be84-681dfdc530a4.jpeg",
+      "foto": "fotos/L1-F006.jpg",
+      "miniatura": "miniaturas/L1-F006.jpg",
+      "data_registro": "2026-11-30T15:43:08-03:00"
+    },
+    {
+      "id": "L1-F007",
+      "acervo": 1,
+      "nome_original": "119c4bf9-4e8c-42d5-8013-504c8ace4c66.jpeg",
+      "foto": "fotos/L1-F007.jpg",
+      "miniatura": "miniaturas/L1-F007.jpg",
+      "data_registro": "2026-11-30T15:42:47-03:00"
+    },
+    {
+      "id": "L1-F008",
+      "acervo": 1,
+      "nome_original": "17e2a064-dcba-461c-895c-e9ac1fd793cc.jpeg",
+      "foto": "fotos/L1-F008.jpg",
+      "miniatura": "miniaturas/L1-F008.jpg",
+      "data_registro": "2026-11-30T15:43:09-03:00"
+    },
+    {
+      "id": "L1-F009",
+      "acervo": 1,
+      "nome_original": "194e68ea-de9e-4c44-b3a0-2639ab20ab85.jpeg",
+      "foto": "fotos/L1-F009.jpg",
+      "miniatura": "miniaturas/L1-F009.jpg",
+      "data_registro": "2026-11-27T15:33:39-03:00"
+    },
+    {
+      "id": "L1-F010",
+      "acervo": 1,
+      "nome_original": "199fc913-5603-41a8-b61e-3b84784c96ba.jpeg",
+      "foto": "fotos/L1-F010.jpg",
+      "miniatura": "miniaturas/L1-F010.jpg",
+      "data_registro": "2026-11-30T15:43:31-03:00"
+    },
+    {
+      "id": "L1-F011",
+      "acervo": 1,
+      "nome_original": "1a2366a8-c9d4-4a53-b011-c97f1eedf8ea.jpeg",
+      "foto": "fotos/L1-F011.jpg",
+      "miniatura": "miniaturas/L1-F011.jpg",
+      "data_registro": "2026-11-27T15:33:40-03:00"
+    },
+    {
+      "id": "L1-F012",
+      "acervo": 1,
+      "nome_original": "1bc2f236-aec5-4a39-85cf-8dd999d57fb4.jpeg",
+      "foto": "fotos/L1-F012.jpg",
+      "miniatura": "miniaturas/L1-F012.jpg",
+      "data_registro": "2026-11-30T15:43:28-03:00"
+    },
+    {
+      "id": "L1-F013",
+      "acervo": 1,
+      "nome_original": "1f89e7cb-bba7-4ee0-9508-0d19cc89d5d1.jpeg",
+      "foto": "fotos/L1-F013.jpg",
+      "miniatura": "miniaturas/L1-F013.jpg",
+      "data_registro": "2026-11-27T16:03:45-03:00"
+    },
+    {
+      "id": "L1-F014",
+      "acervo": 1,
+      "nome_original": "20261127_091916.jpg",
+      "foto": "fotos/L1-F014.jpg",
+      "miniatura": "miniaturas/L1-F014.jpg",
+      "data_registro": "2026-11-27T09:19:16-03:00"
+    },
+    {
+      "id": "L1-F015",
+      "acervo": 1,
+      "nome_original": "20261127_091919.jpg",
+      "foto": "fotos/L1-F015.jpg",
+      "miniatura": "miniaturas/L1-F015.jpg",
+      "data_registro": "2026-11-27T09:19:19-03:00"
+    },
+    {
+      "id": "L1-F016",
+      "acervo": 1,
+      "nome_original": "20261127_091922.jpg",
+      "foto": "fotos/L1-F016.jpg",
+      "miniatura": "miniaturas/L1-F016.jpg",
+      "data_registro": "2026-11-27T09:19:22-03:00"
+    },
+    {
+      "id": "L1-F017",
+      "acervo": 1,
+      "nome_original": "20261127_092011.jpg",
+      "foto": "fotos/L1-F017.jpg",
+      "miniatura": "miniaturas/L1-F017.jpg",
+      "data_registro": "2026-11-27T09:20:11-03:00"
+    },
+    {
+      "id": "L1-F018",
+      "acervo": 1,
+      "nome_original": "20261127_092041.jpg",
+      "foto": "fotos/L1-F018.jpg",
+      "miniatura": "miniaturas/L1-F018.jpg",
+      "data_registro": "2026-11-27T09:20:41-03:00"
+    },
+    {
+      "id": "L1-F019",
+      "acervo": 1,
+      "nome_original": "20261127_092121.jpg",
+      "foto": "fotos/L1-F019.jpg",
+      "miniatura": "miniaturas/L1-F019.jpg",
+      "data_registro": "2026-11-27T09:21:21-03:00"
+    },
+    {
+      "id": "L1-F020",
+      "acervo": 1,
+      "nome_original": "20261127_092123.jpg",
+      "foto": "fotos/L1-F020.jpg",
+      "miniatura": "miniaturas/L1-F020.jpg",
+      "data_registro": "2026-11-27T09:21:23-03:00"
+    },
+    {
+      "id": "L1-F021",
+      "acervo": 1,
+      "nome_original": "20261127_092125.jpg",
+      "foto": "fotos/L1-F021.jpg",
+      "miniatura": "miniaturas/L1-F021.jpg",
+      "data_registro": "2026-11-27T09:21:25-03:00"
+    },
+    {
+      "id": "L1-F022",
+      "acervo": 1,
+      "nome_original": "20261127_092132.jpg",
+      "foto": "fotos/L1-F022.jpg",
+      "miniatura": "miniaturas/L1-F022.jpg",
+      "data_registro": "2026-11-27T09:21:32-03:00"
+    },
+    {
+      "id": "L1-F023",
+      "acervo": 1,
+      "nome_original": "20261127_092148.jpg",
+      "foto": "fotos/L1-F023.jpg",
+      "miniatura": "miniaturas/L1-F023.jpg",
+      "data_registro": "2026-11-27T09:21:48-03:00"
+    },
+    {
+      "id": "L1-F024",
+      "acervo": 1,
+      "nome_original": "20261127_092150.jpg",
+      "foto": "fotos/L1-F024.jpg",
+      "miniatura": "miniaturas/L1-F024.jpg",
+      "data_registro": "2026-11-27T09:21:50-03:00"
+    },
+    {
+      "id": "L1-F025",
+      "acervo": 1,
+      "nome_original": "20261127_092245.jpg",
+      "foto": "fotos/L1-F025.jpg",
+      "miniatura": "miniaturas/L1-F025.jpg",
+      "data_registro": "2026-11-27T09:22:45-03:00"
+    },
+    {
+      "id": "L1-F026",
+      "acervo": 1,
+      "nome_original": "20261127_092257.jpg",
+      "foto": "fotos/L1-F026.jpg",
+      "miniatura": "miniaturas/L1-F026.jpg",
+      "data_registro": "2026-11-27T09:22:57-03:00"
+    },
+    {
+      "id": "L1-F027",
+      "acervo": 1,
+      "nome_original": "20261127_092259.jpg",
+      "foto": "fotos/L1-F027.jpg",
+      "miniatura": "miniaturas/L1-F027.jpg",
+      "data_registro": "2026-11-27T09:22:59-03:00"
+    },
+    {
+      "id": "L1-F028",
+      "acervo": 1,
+      "nome_original": "20261127_092307.jpg",
+      "foto": "fotos/L1-F028.jpg",
+      "miniatura": "miniaturas/L1-F028.jpg",
+      "data_registro": "2026-11-27T09:23:07-03:00"
+    },
+    {
+      "id": "L1-F029",
+      "acervo": 1,
+      "nome_original": "20261127_092327.jpg",
+      "foto": "fotos/L1-F029.jpg",
+      "miniatura": "miniaturas/L1-F029.jpg",
+      "data_registro": "2026-11-27T09:23:27-03:00"
+    },
+    {
+      "id": "L1-F030",
+      "acervo": 1,
+      "nome_original": "20261127_092329.jpg",
+      "foto": "fotos/L1-F030.jpg",
+      "miniatura": "miniaturas/L1-F030.jpg",
+      "data_registro": "2026-11-27T09:23:29-03:00"
+    },
+    {
+      "id": "L1-F031",
+      "acervo": 1,
+      "nome_original": "20261127_092354.jpg",
+      "foto": "fotos/L1-F031.jpg",
+      "miniatura": "miniaturas/L1-F031.jpg",
+      "data_registro": "2026-11-27T09:23:54-03:00"
+    },
+    {
+      "id": "L1-F032",
+      "acervo": 1,
+      "nome_original": "20261127_092400.jpg",
+      "foto": "fotos/L1-F032.jpg",
+      "miniatura": "miniaturas/L1-F032.jpg",
+      "data_registro": "2026-11-27T09:24:00-03:00"
+    },
+    {
+      "id": "L1-F033",
+      "acervo": 1,
+      "nome_original": "20261127_092411.jpg",
+      "foto": "fotos/L1-F033.jpg",
+      "miniatura": "miniaturas/L1-F033.jpg",
+      "data_registro": "2026-11-27T09:24:11-03:00"
+    },
+    {
+      "id": "L1-F034",
+      "acervo": 1,
+      "nome_original": "20261127_092930.jpg",
+      "foto": "fotos/L1-F034.jpg",
+      "miniatura": "miniaturas/L1-F034.jpg",
+      "data_registro": "2026-11-27T09:29:30-03:00"
+    },
+    {
+      "id": "L1-F036",
+      "acervo": 1,
+      "nome_original": "20261127_093031.jpg",
+      "foto": "fotos/L1-F036.jpg",
+      "miniatura": "miniaturas/L1-F036.jpg",
+      "data_registro": "2026-11-27T09:30:31-03:00"
+    },
+    {
+      "id": "L1-F037",
+      "acervo": 1,
+      "nome_original": "20261127_093053.jpg",
+      "foto": "fotos/L1-F037.jpg",
+      "miniatura": "miniaturas/L1-F037.jpg",
+      "data_registro": "2026-11-27T09:30:53-03:00"
+    },
+    {
+      "id": "L1-F038",
+      "acervo": 1,
+      "nome_original": "20261127_093737.jpg",
+      "foto": "fotos/L1-F038.jpg",
+      "miniatura": "miniaturas/L1-F038.jpg",
+      "data_registro": "2026-11-27T09:37:37-03:00"
+    },
+    {
+      "id": "L1-F039",
+      "acervo": 1,
+      "nome_original": "20261127_093748.jpg",
+      "foto": "fotos/L1-F039.jpg",
+      "miniatura": "miniaturas/L1-F039.jpg",
+      "data_registro": "2026-11-27T09:37:48-03:00"
+    },
+    {
+      "id": "L1-F041",
+      "acervo": 1,
+      "nome_original": "20261127_094521.jpg",
+      "foto": "fotos/L1-F041.jpg",
+      "miniatura": "miniaturas/L1-F041.jpg",
+      "data_registro": "2026-11-27T09:45:21-03:00"
+    },
+    {
+      "id": "L1-F042",
+      "acervo": 1,
+      "nome_original": "20261127_094526.jpg",
+      "foto": "fotos/L1-F042.jpg",
+      "miniatura": "miniaturas/L1-F042.jpg",
+      "data_registro": "2026-11-27T09:45:26-03:00"
+    },
+    {
+      "id": "L1-F043",
+      "acervo": 1,
+      "nome_original": "20261127_094528.jpg",
+      "foto": "fotos/L1-F043.jpg",
+      "miniatura": "miniaturas/L1-F043.jpg",
+      "data_registro": "2026-11-27T09:45:28-03:00"
+    },
+    {
+      "id": "L1-F045",
+      "acervo": 1,
+      "nome_original": "20261127_094808.jpg",
+      "foto": "fotos/L1-F045.jpg",
+      "miniatura": "miniaturas/L1-F045.jpg",
+      "data_registro": "2026-11-27T09:48:08-03:00"
+    },
+    {
+      "id": "L1-F046",
+      "acervo": 1,
+      "nome_original": "20261127_094818.jpg",
+      "foto": "fotos/L1-F046.jpg",
+      "miniatura": "miniaturas/L1-F046.jpg",
+      "data_registro": "2026-11-27T09:48:18-03:00"
+    },
+    {
+      "id": "L1-F047",
+      "acervo": 1,
+      "nome_original": "20261127_094842.jpg",
+      "foto": "fotos/L1-F047.jpg",
+      "miniatura": "miniaturas/L1-F047.jpg",
+      "data_registro": "2026-11-27T09:48:42-03:00"
+    },
+    {
+      "id": "L1-F048",
+      "acervo": 1,
+      "nome_original": "20261127_094850.jpg",
+      "foto": "fotos/L1-F048.jpg",
+      "miniatura": "miniaturas/L1-F048.jpg",
+      "data_registro": "2026-11-27T09:48:50-03:00"
+    },
+    {
+      "id": "L1-F049",
+      "acervo": 1,
+      "nome_original": "20261127_094854.jpg",
+      "foto": "fotos/L1-F049.jpg",
+      "miniatura": "miniaturas/L1-F049.jpg",
+      "data_registro": "2026-11-27T09:48:54-03:00"
+    },
+    {
+      "id": "L1-F050",
+      "acervo": 1,
+      "nome_original": "20261127_094856.jpg",
+      "foto": "fotos/L1-F050.jpg",
+      "miniatura": "miniaturas/L1-F050.jpg",
+      "data_registro": "2026-11-27T09:48:56-03:00"
+    },
+    {
+      "id": "L1-F051",
+      "acervo": 1,
+      "nome_original": "20261127_095012.jpg",
+      "foto": "fotos/L1-F051.jpg",
+      "miniatura": "miniaturas/L1-F051.jpg",
+      "data_registro": "2026-11-27T09:50:12-03:00"
+    },
+    {
+      "id": "L1-F052",
+      "acervo": 1,
+      "nome_original": "224dd5a0-ee9a-41d4-85dd-aebf3c12af8c.jpeg",
+      "foto": "fotos/L1-F052.jpg",
+      "miniatura": "miniaturas/L1-F052.jpg",
+      "data_registro": "2026-11-30T15:42:47-03:00"
+    },
+    {
+      "id": "L1-F054",
+      "acervo": 1,
+      "nome_original": "28fd0bf1-abeb-4d2b-8f62-e61c30ae82fa.jpeg",
+      "foto": "fotos/L1-F054.jpg",
+      "miniatura": "miniaturas/L1-F054.jpg",
+      "data_registro": "2026-11-27T12:05:29-03:00"
+    },
+    {
+      "id": "L1-F055",
+      "acervo": 1,
+      "nome_original": "2c4b85fa-50c7-420b-8b14-825247840803.jpeg",
+      "foto": "fotos/L1-F055.jpg",
+      "miniatura": "miniaturas/L1-F055.jpg",
+      "data_registro": "2026-11-30T15:43:41-03:00"
+    },
+    {
+      "id": "L1-F056",
+      "acervo": 1,
+      "nome_original": "2db804f7-9d58-4da1-8dc7-4b4ec264b1b2.jpeg",
+      "foto": "fotos/L1-F056.jpg",
+      "miniatura": "miniaturas/L1-F056.jpg",
+      "data_registro": "2026-11-30T15:42:44-03:00"
+    },
+    {
+      "id": "L1-F057",
+      "acervo": 1,
+      "nome_original": "2faeb8fd-c27e-4f2b-86e0-9e4a6df904fa.jpeg",
+      "foto": "fotos/L1-F057.jpg",
+      "miniatura": "miniaturas/L1-F057.jpg",
+      "data_registro": "2026-11-30T15:43:27-03:00"
+    },
+    {
+      "id": "L1-F058",
+      "acervo": 1,
+      "nome_original": "31c0293e-dfab-4623-8537-b03e460b59c3.jpeg",
+      "foto": "fotos/L1-F058.jpg",
+      "miniatura": "miniaturas/L1-F058.jpg",
+      "data_registro": "2026-11-30T15:42:45-03:00"
+    },
+    {
+      "id": "L1-F059",
+      "acervo": 1,
+      "nome_original": "31f9e314-c789-4373-ab4f-adecaa242937.jpeg",
+      "foto": "fotos/L1-F059.jpg",
+      "miniatura": "miniaturas/L1-F059.jpg",
+      "data_registro": "2026-11-27T12:05:26-03:00"
+    },
+    {
+      "id": "L1-F061",
+      "acervo": 1,
+      "nome_original": "333ac794-a686-4276-9a34-04febc516e77.jpeg",
+      "foto": "fotos/L1-F061.jpg",
+      "miniatura": "miniaturas/L1-F061.jpg",
+      "data_registro": "2026-11-27T08:50:20-03:00"
+    },
+    {
+      "id": "L1-F062",
+      "acervo": 1,
+      "nome_original": "342cb39c-475a-4961-81ee-014db88f4b06.jpeg",
+      "foto": "fotos/L1-F062.jpg",
+      "miniatura": "miniaturas/L1-F062.jpg",
+      "data_registro": "2026-11-27T15:33:40-03:00"
+    },
+    {
+      "id": "L1-F064",
+      "acervo": 1,
+      "nome_original": "3b99635b-794c-4556-be18-2cf18c42fcad.jpeg",
+      "foto": "fotos/L1-F064.jpg",
+      "miniatura": "miniaturas/L1-F064.jpg",
+      "data_registro": "2026-11-27T08:50:19-03:00"
+    },
+    {
+      "id": "L1-F065",
+      "acervo": 1,
+      "nome_original": "403e627c-42ba-48c7-9e86-66076d021b2b.jpeg",
+      "foto": "fotos/L1-F065.jpg",
+      "miniatura": "miniaturas/L1-F065.jpg",
+      "data_registro": "2026-11-30T15:43:08-03:00"
+    },
+    {
+      "id": "L1-F066",
+      "acervo": 1,
+      "nome_original": "40a2f319-f3f0-4a58-a712-ffcc19ca6002.jpeg",
+      "foto": "fotos/L1-F066.jpg",
+      "miniatura": "miniaturas/L1-F066.jpg",
+      "data_registro": "2026-11-30T15:43:13-03:00"
+    },
+    {
+      "id": "L1-F068",
+      "acervo": 1,
+      "nome_original": "41b12bef-dd2d-4927-83c1-cb45c28f5b37.jpeg",
+      "foto": "fotos/L1-F068.jpg",
+      "miniatura": "miniaturas/L1-F068.jpg",
+      "data_registro": "2026-11-27T08:50:20-03:00"
+    },
+    {
+      "id": "L1-F069",
+      "acervo": 1,
+      "nome_original": "4245ea51-1b12-4aed-bb15-48f3552819b8.jpeg",
+      "foto": "fotos/L1-F069.jpg",
+      "miniatura": "miniaturas/L1-F069.jpg",
+      "data_registro": "2026-11-30T15:43:35-03:00"
+    },
+    {
+      "id": "L1-F070",
+      "acervo": 1,
+      "nome_original": "4352c737-6681-4981-b2b7-b49912cb98cf.jpeg",
+      "foto": "fotos/L1-F070.jpg",
+      "miniatura": "miniaturas/L1-F070.jpg",
+      "data_registro": "2026-11-27T12:05:31-03:00"
+    },
+    {
+      "id": "L1-F072",
+      "acervo": 1,
+      "nome_original": "45a3ad01-e630-48fe-ba84-411e513402cc.jpeg",
+      "foto": "fotos/L1-F072.jpg",
+      "miniatura": "miniaturas/L1-F072.jpg",
+      "data_registro": "2026-11-27T08:50:20-03:00"
+    },
+    {
+      "id": "L1-F074",
+      "acervo": 1,
+      "nome_original": "4d5a4103-80cf-450a-a359-9c4b35cd68ae.jpeg",
+      "foto": "fotos/L1-F074.jpg",
+      "miniatura": "miniaturas/L1-F074.jpg",
+      "data_registro": "2026-11-27T08:50:19-03:00"
+    },
+    {
+      "id": "L1-F075",
+      "acervo": 1,
+      "nome_original": "50ebfc59-ee60-421d-b3cc-75fa871044d1.jpeg",
+      "foto": "fotos/L1-F075.jpg",
+      "miniatura": "miniaturas/L1-F075.jpg",
+      "data_registro": "2026-11-30T15:42:49-03:00"
+    },
+    {
+      "id": "L1-F076",
+      "acervo": 1,
+      "nome_original": "56949cb5-79fb-4b96-b4b1-8ea94150e386.jpeg",
+      "foto": "fotos/L1-F076.jpg",
+      "miniatura": "miniaturas/L1-F076.jpg",
+      "data_registro": "2026-11-30T15:43:13-03:00"
+    },
+    {
+      "id": "L1-F077",
+      "acervo": 1,
+      "nome_original": "5a3e7168-6f20-47ff-9438-9efbfae5ba88.jpeg",
+      "foto": "fotos/L1-F077.jpg",
+      "miniatura": "miniaturas/L1-F077.jpg",
+      "data_registro": "2026-11-27T12:05:26-03:00"
+    },
+    {
+      "id": "L1-F078",
+      "acervo": 1,
+      "nome_original": "5b5eb34c-b6ca-478a-a730-5a3285a0b687.jpeg",
+      "foto": "fotos/L1-F078.jpg",
+      "miniatura": "miniaturas/L1-F078.jpg",
+      "data_registro": "2026-11-27T19:11:17-03:00"
+    },
+    {
+      "id": "L1-F079",
+      "acervo": 1,
+      "nome_original": "5b74b191-4e2b-4ff3-91e7-149fa6648443.jpeg",
+      "foto": "fotos/L1-F079.jpg",
+      "miniatura": "miniaturas/L1-F079.jpg",
+      "data_registro": "2026-11-29T07:12:23-03:00"
+    },
+    {
+      "id": "L1-F080",
+      "acervo": 1,
+      "nome_original": "5e397830-52a3-4004-b8cf-63cb370e2280.jpeg",
+      "foto": "fotos/L1-F080.jpg",
+      "miniatura": "miniaturas/L1-F080.jpg",
+      "data_registro": "2026-11-30T15:43:35-03:00"
+    },
+    {
+      "id": "L1-F081",
+      "acervo": 1,
+      "nome_original": "60a84cd1-c6ee-4ad6-9282-e042086645fd.jpeg",
+      "foto": "fotos/L1-F081.jpg",
+      "miniatura": "miniaturas/L1-F081.jpg",
+      "data_registro": "2026-11-30T15:42:41-03:00"
+    },
+    {
+      "id": "L1-F082",
+      "acervo": 1,
+      "nome_original": "6828fd51-d0cc-4d8c-ae00-4fcb83cf08fb.jpeg",
+      "foto": "fotos/L1-F082.jpg",
+      "miniatura": "miniaturas/L1-F082.jpg",
+      "data_registro": "2026-11-30T15:42:43-03:00"
+    },
+    {
+      "id": "L1-F083",
+      "acervo": 1,
+      "nome_original": "687f1548-67ff-4b64-ab28-c2cc45c778af.jpeg",
+      "foto": "fotos/L1-F083.jpg",
+      "miniatura": "miniaturas/L1-F083.jpg",
+      "data_registro": "2026-11-27T15:33:40-03:00"
+    },
+    {
+      "id": "L1-F084",
+      "acervo": 1,
+      "nome_original": "68f8bfd7-6ed8-403f-8950-a1674aca4ffe.jpeg",
+      "foto": "fotos/L1-F084.jpg",
+      "miniatura": "miniaturas/L1-F084.jpg",
+      "data_registro": "2026-11-30T15:43:13-03:00"
+    },
+    {
+      "id": "L1-F085",
+      "acervo": 1,
+      "nome_original": "69cc1edb-403e-4def-8f18-5cb4757f09dd.jpeg",
+      "foto": "fotos/L1-F085.jpg",
+      "miniatura": "miniaturas/L1-F085.jpg",
+      "data_registro": "2026-11-30T15:43:39-03:00"
+    },
+    {
+      "id": "L1-F086",
+      "acervo": 1,
+      "nome_original": "6fd9d21f-12fd-4769-a6d1-8368aa2a06a4.jpeg",
+      "foto": "fotos/L1-F086.jpg",
+      "miniatura": "miniaturas/L1-F086.jpg",
+      "data_registro": "2026-11-30T15:43:07-03:00"
+    },
+    {
+      "id": "L1-F088",
+      "acervo": 1,
+      "nome_original": "73e04ee3-7a69-49a9-b612-b19ad6fa424c.jpeg",
+      "foto": "fotos/L1-F088.jpg",
+      "miniatura": "miniaturas/L1-F088.jpg",
+      "data_registro": "2026-11-27T16:03:45-03:00"
+    },
+    {
+      "id": "L1-F089",
+      "acervo": 1,
+      "nome_original": "7e6a68a6-1ba1-4db9-804b-93f40456940d.jpeg",
+      "foto": "fotos/L1-F089.jpg",
+      "miniatura": "miniaturas/L1-F089.jpg",
+      "data_registro": "2026-11-27T12:05:26-03:00"
+    },
+    {
+      "id": "L1-F090",
+      "acervo": 1,
+      "nome_original": "82a62793-0de0-459b-8588-8f69eeca3302.jpeg",
+      "foto": "fotos/L1-F090.jpg",
+      "miniatura": "miniaturas/L1-F090.jpg",
+      "data_registro": "2026-11-27T19:11:17-03:00"
+    },
+    {
+      "id": "L1-F092",
+      "acervo": 1,
+      "nome_original": "91eaa274-304c-4285-a601-6512ce5e55d2.jpeg",
+      "foto": "fotos/L1-F092.jpg",
+      "miniatura": "miniaturas/L1-F092.jpg",
+      "data_registro": "2026-11-27T12:05:31-03:00"
+    },
+    {
+      "id": "L1-F093",
+      "acervo": 1,
+      "nome_original": "98f4608d-d63f-43e6-8af2-96f3481d399b.jpeg",
+      "foto": "fotos/L1-F093.jpg",
+      "miniatura": "miniaturas/L1-F093.jpg",
+      "data_registro": "2026-11-30T15:43:07-03:00"
+    },
+    {
+      "id": "L1-F094",
+      "acervo": 1,
+      "nome_original": "9d0ff41c-fb5f-4b87-9862-6a7ea90ae46f.jpeg",
+      "foto": "fotos/L1-F094.jpg",
+      "miniatura": "miniaturas/L1-F094.jpg",
+      "data_registro": "2026-11-30T15:43:07-03:00"
+    },
+    {
+      "id": "L2-F001",
+      "acervo": 2,
+      "nome_original": "20261127_095016.jpg",
+      "foto": "fotos/L2-F001.jpg",
+      "miniatura": "miniaturas/L2-F001.jpg",
+      "data_registro": "2026-11-27T09:50:16-03:00"
+    },
+    {
+      "id": "L2-F002",
+      "acervo": 2,
+      "nome_original": "20261127_095619.jpg",
+      "foto": "fotos/L2-F002.jpg",
+      "miniatura": "miniaturas/L2-F002.jpg",
+      "data_registro": "2026-11-27T09:56:19-03:00"
+    },
+    {
+      "id": "L2-F003",
+      "acervo": 2,
+      "nome_original": "20261127_095922.jpg",
+      "foto": "fotos/L2-F003.jpg",
+      "miniatura": "miniaturas/L2-F003.jpg",
+      "data_registro": "2026-11-27T09:59:22-03:00"
+    },
+    {
+      "id": "L2-F004",
+      "acervo": 2,
+      "nome_original": "20261127_095927.jpg",
+      "foto": "fotos/L2-F004.jpg",
+      "miniatura": "miniaturas/L2-F004.jpg",
+      "data_registro": "2026-11-27T09:59:27-03:00"
+    },
+    {
+      "id": "L2-F005",
+      "acervo": 2,
+      "nome_original": "20261127_095930.jpg",
+      "foto": "fotos/L2-F005.jpg",
+      "miniatura": "miniaturas/L2-F005.jpg",
+      "data_registro": "2026-11-27T09:59:30-03:00"
+    },
+    {
+      "id": "L2-F006",
+      "acervo": 2,
+      "nome_original": "20261127_100215.jpg",
+      "foto": "fotos/L2-F006.jpg",
+      "miniatura": "miniaturas/L2-F006.jpg",
+      "data_registro": "2026-11-27T10:02:15-03:00"
+    },
+    {
+      "id": "L2-F007",
+      "acervo": 2,
+      "nome_original": "20261127_100216.jpg",
+      "foto": "fotos/L2-F007.jpg",
+      "miniatura": "miniaturas/L2-F007.jpg",
+      "data_registro": "2026-11-27T10:02:16-03:00"
+    },
+    {
+      "id": "L2-F008",
+      "acervo": 2,
+      "nome_original": "20261127_100218.jpg",
+      "foto": "fotos/L2-F008.jpg",
+      "miniatura": "miniaturas/L2-F008.jpg",
+      "data_registro": "2026-11-27T10:02:18-03:00"
+    },
+    {
+      "id": "L2-F010",
+      "acervo": 2,
+      "nome_original": "20261127_100237.jpg",
+      "foto": "fotos/L2-F010.jpg",
+      "miniatura": "miniaturas/L2-F010.jpg",
+      "data_registro": "2026-11-27T10:02:37-03:00"
+    },
+    {
+      "id": "L2-F013",
+      "acervo": 2,
+      "nome_original": "20261127_101033.jpg",
+      "foto": "fotos/L2-F013.jpg",
+      "miniatura": "miniaturas/L2-F013.jpg",
+      "data_registro": "2026-11-27T10:10:33-03:00"
+    },
+    {
+      "id": "L2-F014",
+      "acervo": 2,
+      "nome_original": "20261127_101846.jpg",
+      "foto": "fotos/L2-F014.jpg",
+      "miniatura": "miniaturas/L2-F014.jpg",
+      "data_registro": "2026-11-27T10:18:46-03:00"
+    },
+    {
+      "id": "L2-F015",
+      "acervo": 2,
+      "nome_original": "20261127_101849.jpg",
+      "foto": "fotos/L2-F015.jpg",
+      "miniatura": "miniaturas/L2-F015.jpg",
+      "data_registro": "2026-11-27T10:18:49-03:00"
+    },
+    {
+      "id": "L2-F016",
+      "acervo": 2,
+      "nome_original": "20261127_101851.jpg",
+      "foto": "fotos/L2-F016.jpg",
+      "miniatura": "miniaturas/L2-F016.jpg",
+      "data_registro": "2026-11-27T10:18:51-03:00"
+    },
+    {
+      "id": "L2-F018",
+      "acervo": 2,
+      "nome_original": "20261127_102618.jpg",
+      "foto": "fotos/L2-F018.jpg",
+      "miniatura": "miniaturas/L2-F018.jpg",
+      "data_registro": "2026-11-27T10:26:18-03:00"
+    },
+    {
+      "id": "L2-F019",
+      "acervo": 2,
+      "nome_original": "20261127_102709.jpg",
+      "foto": "fotos/L2-F019.jpg",
+      "miniatura": "miniaturas/L2-F019.jpg",
+      "data_registro": "2026-11-27T10:27:09-03:00"
+    },
+    {
+      "id": "L2-F020",
+      "acervo": 2,
+      "nome_original": "20261127_102739.jpg",
+      "foto": "fotos/L2-F020.jpg",
+      "miniatura": "miniaturas/L2-F020.jpg",
+      "data_registro": "2026-11-27T10:27:39-03:00"
+    },
+    {
+      "id": "L2-F021",
+      "acervo": 2,
+      "nome_original": "20261127_102742.jpg",
+      "foto": "fotos/L2-F021.jpg",
+      "miniatura": "miniaturas/L2-F021.jpg",
+      "data_registro": "2026-11-27T10:27:42-03:00"
+    },
+    {
+      "id": "L2-F022",
+      "acervo": 2,
+      "nome_original": "20261127_102744.jpg",
+      "foto": "fotos/L2-F022.jpg",
+      "miniatura": "miniaturas/L2-F022.jpg",
+      "data_registro": "2026-11-27T10:27:44-03:00"
+    },
+    {
+      "id": "L2-F024",
+      "acervo": 2,
+      "nome_original": "20261127_105143.jpg",
+      "foto": "fotos/L2-F024.jpg",
+      "miniatura": "miniaturas/L2-F024.jpg",
+      "data_registro": "2026-11-27T10:51:43-03:00"
+    },
+    {
+      "id": "L2-F025",
+      "acervo": 2,
+      "nome_original": "20261127_105655.jpg",
+      "foto": "fotos/L2-F025.jpg",
+      "miniatura": "miniaturas/L2-F025.jpg",
+      "data_registro": "2026-11-27T10:56:55-03:00"
+    },
+    {
+      "id": "L2-F026",
+      "acervo": 2,
+      "nome_original": "20261127_105656.jpg",
+      "foto": "fotos/L2-F026.jpg",
+      "miniatura": "miniaturas/L2-F026.jpg",
+      "data_registro": "2026-11-27T10:56:56-03:00"
+    },
+    {
+      "id": "L2-F027",
+      "acervo": 2,
+      "nome_original": "20261127_105658.jpg",
+      "foto": "fotos/L2-F027.jpg",
+      "miniatura": "miniaturas/L2-F027.jpg",
+      "data_registro": "2026-11-27T10:56:58-03:00"
+    },
+    {
+      "id": "L2-F028",
+      "acervo": 2,
+      "nome_original": "20261127_105700.jpg",
+      "foto": "fotos/L2-F028.jpg",
+      "miniatura": "miniaturas/L2-F028.jpg",
+      "data_registro": "2026-11-27T10:57:00-03:00"
+    },
+    {
+      "id": "L2-F029",
+      "acervo": 2,
+      "nome_original": "20261127_105703.jpg",
+      "foto": "fotos/L2-F029.jpg",
+      "miniatura": "miniaturas/L2-F029.jpg",
+      "data_registro": "2026-11-27T10:57:03-03:00"
+    },
+    {
+      "id": "L2-F030",
+      "acervo": 2,
+      "nome_original": "20261127_110142.jpg",
+      "foto": "fotos/L2-F030.jpg",
+      "miniatura": "miniaturas/L2-F030.jpg",
+      "data_registro": "2026-11-27T11:01:42-03:00"
+    },
+    {
+      "id": "L2-F031",
+      "acervo": 2,
+      "nome_original": "20261127_110145.jpg",
+      "foto": "fotos/L2-F031.jpg",
+      "miniatura": "miniaturas/L2-F031.jpg",
+      "data_registro": "2026-11-27T11:01:45-03:00"
+    },
+    {
+      "id": "L2-F032",
+      "acervo": 2,
+      "nome_original": "20261127_110204.jpg",
+      "foto": "fotos/L2-F032.jpg",
+      "miniatura": "miniaturas/L2-F032.jpg",
+      "data_registro": "2026-11-27T11:02:04-03:00"
+    },
+    {
+      "id": "L2-F033",
+      "acervo": 2,
+      "nome_original": "20261127_110206.jpg",
+      "foto": "fotos/L2-F033.jpg",
+      "miniatura": "miniaturas/L2-F033.jpg",
+      "data_registro": "2026-11-27T11:02:06-03:00"
+    },
+    {
+      "id": "L2-F034",
+      "acervo": 2,
+      "nome_original": "20261127_110208.jpg",
+      "foto": "fotos/L2-F034.jpg",
+      "miniatura": "miniaturas/L2-F034.jpg",
+      "data_registro": "2026-11-27T11:02:08-03:00"
+    },
+    {
+      "id": "L2-F035",
+      "acervo": 2,
+      "nome_original": "20261127_110332.jpg",
+      "foto": "fotos/L2-F035.jpg",
+      "miniatura": "miniaturas/L2-F035.jpg",
+      "data_registro": "2026-11-27T11:03:32-03:00"
+    },
+    {
+      "id": "L2-F036",
+      "acervo": 2,
+      "nome_original": "20261127_141923.jpg",
+      "foto": "fotos/L2-F036.jpg",
+      "miniatura": "miniaturas/L2-F036.jpg",
+      "data_registro": "2026-11-27T14:19:23-03:00"
+    },
+    {
+      "id": "L2-F037",
+      "acervo": 2,
+      "nome_original": "20261127_141938.jpg",
+      "foto": "fotos/L2-F037.jpg",
+      "miniatura": "miniaturas/L2-F037.jpg",
+      "data_registro": "2026-11-27T14:19:38-03:00"
+    },
+    {
+      "id": "L2-F038",
+      "acervo": 2,
+      "nome_original": "20261127_141954.jpg",
+      "foto": "fotos/L2-F038.jpg",
+      "miniatura": "miniaturas/L2-F038.jpg",
+      "data_registro": "2026-11-27T14:19:54-03:00"
+    },
+    {
+      "id": "L2-F039",
+      "acervo": 2,
+      "nome_original": "20261127_141956.jpg",
+      "foto": "fotos/L2-F039.jpg",
+      "miniatura": "miniaturas/L2-F039.jpg",
+      "data_registro": "2026-11-27T14:19:56-03:00"
+    },
+    {
+      "id": "L2-F040",
+      "acervo": 2,
+      "nome_original": "20261127_142008.jpg",
+      "foto": "fotos/L2-F040.jpg",
+      "miniatura": "miniaturas/L2-F040.jpg",
+      "data_registro": "2026-11-27T14:20:08-03:00"
+    },
+    {
+      "id": "L2-F042",
+      "acervo": 2,
+      "nome_original": "20261127_142212.jpg",
+      "foto": "fotos/L2-F042.jpg",
+      "miniatura": "miniaturas/L2-F042.jpg",
+      "data_registro": "2026-11-27T14:22:12-03:00"
+    },
+    {
+      "id": "L2-F043",
+      "acervo": 2,
+      "nome_original": "20261127_142217.jpg",
+      "foto": "fotos/L2-F043.jpg",
+      "miniatura": "miniaturas/L2-F043.jpg",
+      "data_registro": "2026-11-27T14:22:17-03:00"
+    },
+    {
+      "id": "L2-F044",
+      "acervo": 2,
+      "nome_original": "20261127_142225.jpg",
+      "foto": "fotos/L2-F044.jpg",
+      "miniatura": "miniaturas/L2-F044.jpg",
+      "data_registro": "2026-11-27T14:22:25-03:00"
+    },
+    {
+      "id": "L2-F045",
+      "acervo": 2,
+      "nome_original": "20261127_142227.jpg",
+      "foto": "fotos/L2-F045.jpg",
+      "miniatura": "miniaturas/L2-F045.jpg",
+      "data_registro": "2026-11-27T14:22:27-03:00"
+    },
+    {
+      "id": "L2-F046",
+      "acervo": 2,
+      "nome_original": "20261127_142238.jpg",
+      "foto": "fotos/L2-F046.jpg",
+      "miniatura": "miniaturas/L2-F046.jpg",
+      "data_registro": "2026-11-27T14:22:38-03:00"
+    },
+    {
+      "id": "L2-F048",
+      "acervo": 2,
+      "nome_original": "20261127_142250.jpg",
+      "foto": "fotos/L2-F048.jpg",
+      "miniatura": "miniaturas/L2-F048.jpg",
+      "data_registro": "2026-11-27T14:22:50-03:00"
+    },
+    {
+      "id": "L2-F049",
+      "acervo": 2,
+      "nome_original": "20261127_143839.jpg",
+      "foto": "fotos/L2-F049.jpg",
+      "miniatura": "miniaturas/L2-F049.jpg",
+      "data_registro": "2026-11-27T14:38:39-03:00"
+    },
+    {
+      "id": "L2-F051",
+      "acervo": 2,
+      "nome_original": "20261127_143858.jpg",
+      "foto": "fotos/L2-F051.jpg",
+      "miniatura": "miniaturas/L2-F051.jpg",
+      "data_registro": "2026-11-27T14:38:58-03:00"
+    },
+    {
+      "id": "L2-F052",
+      "acervo": 2,
+      "nome_original": "20261127_143917.jpg",
+      "foto": "fotos/L2-F052.jpg",
+      "miniatura": "miniaturas/L2-F052.jpg",
+      "data_registro": "2026-11-27T14:39:17-03:00"
+    },
+    {
+      "id": "L2-F053",
+      "acervo": 2,
+      "nome_original": "20261127_145141.jpg",
+      "foto": "fotos/L2-F053.jpg",
+      "miniatura": "miniaturas/L2-F053.jpg",
+      "data_registro": "2026-11-27T14:51:41-03:00"
+    },
+    {
+      "id": "L2-F054",
+      "acervo": 2,
+      "nome_original": "20261127_145200.jpg",
+      "foto": "fotos/L2-F054.jpg",
+      "miniatura": "miniaturas/L2-F054.jpg",
+      "data_registro": "2026-11-27T14:52:00-03:00"
+    },
+    {
+      "id": "L2-F056",
+      "acervo": 2,
+      "nome_original": "20261127_145221.jpg",
+      "foto": "fotos/L2-F056.jpg",
+      "miniatura": "miniaturas/L2-F056.jpg",
+      "data_registro": "2026-11-27T14:52:21-03:00"
+    },
+    {
+      "id": "L2-F057",
+      "acervo": 2,
+      "nome_original": "20261127_145314.jpg",
+      "foto": "fotos/L2-F057.jpg",
+      "miniatura": "miniaturas/L2-F057.jpg",
+      "data_registro": "2026-11-27T14:53:14-03:00"
+    },
+    {
+      "id": "L2-F058",
+      "acervo": 2,
+      "nome_original": "20261127_145319.jpg",
+      "foto": "fotos/L2-F058.jpg",
+      "miniatura": "miniaturas/L2-F058.jpg",
+      "data_registro": "2026-11-27T14:53:19-03:00"
+    },
+    {
+      "id": "L2-F060",
+      "acervo": 2,
+      "nome_original": "20261127_145336.jpg",
+      "foto": "fotos/L2-F060.jpg",
+      "miniatura": "miniaturas/L2-F060.jpg",
+      "data_registro": "2026-11-27T14:53:36-03:00"
+    },
+    {
+      "id": "L2-F061",
+      "acervo": 2,
+      "nome_original": "20261127_145356.jpg",
+      "foto": "fotos/L2-F061.jpg",
+      "miniatura": "miniaturas/L2-F061.jpg",
+      "data_registro": "2026-11-27T14:53:56-03:00"
+    },
+    {
+      "id": "L2-F062",
+      "acervo": 2,
+      "nome_original": "20261127_145404.jpg",
+      "foto": "fotos/L2-F062.jpg",
+      "miniatura": "miniaturas/L2-F062.jpg",
+      "data_registro": "2026-11-27T14:54:04-03:00"
+    },
+    {
+      "id": "L2-F063",
+      "acervo": 2,
+      "nome_original": "20261127_151101.jpg",
+      "foto": "fotos/L2-F063.jpg",
+      "miniatura": "miniaturas/L2-F063.jpg",
+      "data_registro": "2026-11-27T15:11:01-03:00"
+    },
+    {
+      "id": "L2-F064",
+      "acervo": 2,
+      "nome_original": "20261127_151129.jpg",
+      "foto": "fotos/L2-F064.jpg",
+      "miniatura": "miniaturas/L2-F064.jpg",
+      "data_registro": "2026-11-27T15:11:29-03:00"
+    },
+    {
+      "id": "L2-F066",
+      "acervo": 2,
+      "nome_original": "20261127_151231.jpg",
+      "foto": "fotos/L2-F066.jpg",
+      "miniatura": "miniaturas/L2-F066.jpg",
+      "data_registro": "2026-11-27T15:12:31-03:00"
+    },
+    {
+      "id": "L2-F067",
+      "acervo": 2,
+      "nome_original": "20261127_151255.jpg",
+      "foto": "fotos/L2-F067.jpg",
+      "miniatura": "miniaturas/L2-F067.jpg",
+      "data_registro": "2026-11-27T15:12:55-03:00"
+    },
+    {
+      "id": "L2-F068",
+      "acervo": 2,
+      "nome_original": "20261127_151305.jpg",
+      "foto": "fotos/L2-F068.jpg",
+      "miniatura": "miniaturas/L2-F068.jpg",
+      "data_registro": "2026-11-27T15:13:05-03:00"
+    },
+    {
+      "id": "L2-F069",
+      "acervo": 2,
+      "nome_original": "20261127_151338.jpg",
+      "foto": "fotos/L2-F069.jpg",
+      "miniatura": "miniaturas/L2-F069.jpg",
+      "data_registro": "2026-11-27T15:13:38-03:00"
+    },
+    {
+      "id": "L2-F070",
+      "acervo": 2,
+      "nome_original": "20261127_160027.jpg",
+      "foto": "fotos/L2-F070.jpg",
+      "miniatura": "miniaturas/L2-F070.jpg",
+      "data_registro": "2026-11-27T16:00:27-03:00"
+    },
+    {
+      "id": "L2-F071",
+      "acervo": 2,
+      "nome_original": "20261127_160033.jpg",
+      "foto": "fotos/L2-F071.jpg",
+      "miniatura": "miniaturas/L2-F071.jpg",
+      "data_registro": "2026-11-27T16:00:33-03:00"
+    },
+    {
+      "id": "L2-F072",
+      "acervo": 2,
+      "nome_original": "20261127_160045.jpg",
+      "foto": "fotos/L2-F072.jpg",
+      "miniatura": "miniaturas/L2-F072.jpg",
+      "data_registro": "2026-11-27T16:00:45-03:00"
+    },
+    {
+      "id": "L2-F073",
+      "acervo": 2,
+      "nome_original": "20261127_160131.jpg",
+      "foto": "fotos/L2-F073.jpg",
+      "miniatura": "miniaturas/L2-F073.jpg",
+      "data_registro": "2026-11-27T16:01:31-03:00"
+    },
+    {
+      "id": "L2-F074",
+      "acervo": 2,
+      "nome_original": "20261127_161101.jpg",
+      "foto": "fotos/L2-F074.jpg",
+      "miniatura": "miniaturas/L2-F074.jpg",
+      "data_registro": "2026-11-27T16:11:01-03:00"
+    },
+    {
+      "id": "L2-F075",
+      "acervo": 2,
+      "nome_original": "20261127_161108.jpg",
+      "foto": "fotos/L2-F075.jpg",
+      "miniatura": "miniaturas/L2-F075.jpg",
+      "data_registro": "2026-11-27T16:11:08-03:00"
+    },
+    {
+      "id": "L2-F076",
+      "acervo": 2,
+      "nome_original": "20261127_161115.jpg",
+      "foto": "fotos/L2-F076.jpg",
+      "miniatura": "miniaturas/L2-F076.jpg",
+      "data_registro": "2026-11-27T16:11:15-03:00"
+    },
+    {
+      "id": "L2-F077",
+      "acervo": 2,
+      "nome_original": "20261127_161136.jpg",
+      "foto": "fotos/L2-F077.jpg",
+      "miniatura": "miniaturas/L2-F077.jpg",
+      "data_registro": "2026-11-27T16:11:36-03:00"
+    },
+    {
+      "id": "L2-F078",
+      "acervo": 2,
+      "nome_original": "20261127_170537.jpg",
+      "foto": "fotos/L2-F078.jpg",
+      "miniatura": "miniaturas/L2-F078.jpg",
+      "data_registro": "2026-11-27T17:05:37-03:00"
+    },
+    {
+      "id": "L2-F080",
+      "acervo": 2,
+      "nome_original": "20261127_170549.jpg",
+      "foto": "fotos/L2-F080.jpg",
+      "miniatura": "miniaturas/L2-F080.jpg",
+      "data_registro": "2026-11-27T17:05:49-03:00"
+    },
+    {
+      "id": "L2-F081",
+      "acervo": 2,
+      "nome_original": "20261128_082745.jpg",
+      "foto": "fotos/L2-F081.jpg",
+      "miniatura": "miniaturas/L2-F081.jpg",
+      "data_registro": "2026-11-28T08:27:45-03:00"
+    },
+    {
+      "id": "L2-F082",
+      "acervo": 2,
+      "nome_original": "20261128_082807.jpg",
+      "foto": "fotos/L2-F082.jpg",
+      "miniatura": "miniaturas/L2-F082.jpg",
+      "data_registro": "2026-11-28T08:28:07-03:00"
+    },
+    {
+      "id": "L2-F083",
+      "acervo": 2,
+      "nome_original": "20261128_082855.jpg",
+      "foto": "fotos/L2-F083.jpg",
+      "miniatura": "miniaturas/L2-F083.jpg",
+      "data_registro": "2026-11-28T08:28:55-03:00"
+    },
+    {
+      "id": "L2-F084",
+      "acervo": 2,
+      "nome_original": "20261128_082857.jpg",
+      "foto": "fotos/L2-F084.jpg",
+      "miniatura": "miniaturas/L2-F084.jpg",
+      "data_registro": "2026-11-28T08:28:57-03:00"
+    },
+    {
+      "id": "L2-F085",
+      "acervo": 2,
+      "nome_original": "20261128_082915.jpg",
+      "foto": "fotos/L2-F085.jpg",
+      "miniatura": "miniaturas/L2-F085.jpg",
+      "data_registro": "2026-11-28T08:29:15-03:00"
+    },
+    {
+      "id": "L2-F087",
+      "acervo": 2,
+      "nome_original": "20261128_082939.jpg",
+      "foto": "fotos/L2-F087.jpg",
+      "miniatura": "miniaturas/L2-F087.jpg",
+      "data_registro": "2026-11-28T08:29:39-03:00"
+    },
+    {
+      "id": "L2-F088",
+      "acervo": 2,
+      "nome_original": "20261128_082941.jpg",
+      "foto": "fotos/L2-F088.jpg",
+      "miniatura": "miniaturas/L2-F088.jpg",
+      "data_registro": "2026-11-28T08:29:41-03:00"
+    },
+    {
+      "id": "L2-F089",
+      "acervo": 2,
+      "nome_original": "20261128_083036.jpg",
+      "foto": "fotos/L2-F089.jpg",
+      "miniatura": "miniaturas/L2-F089.jpg",
+      "data_registro": "2026-11-28T08:30:36-03:00"
+    },
+    {
+      "id": "L2-F090",
+      "acervo": 2,
+      "nome_original": "20261128_083106.jpg",
+      "foto": "fotos/L2-F090.jpg",
+      "miniatura": "miniaturas/L2-F090.jpg",
+      "data_registro": "2026-11-28T08:31:06-03:00"
+    },
+    {
+      "id": "L2-F091",
+      "acervo": 2,
+      "nome_original": "20261128_083108.jpg",
+      "foto": "fotos/L2-F091.jpg",
+      "miniatura": "miniaturas/L2-F091.jpg",
+      "data_registro": "2026-11-28T08:31:08-03:00"
+    },
+    {
+      "id": "L2-F092",
+      "acervo": 2,
+      "nome_original": "20261128_083135.jpg",
+      "foto": "fotos/L2-F092.jpg",
+      "miniatura": "miniaturas/L2-F092.jpg",
+      "data_registro": "2026-11-28T08:31:35-03:00"
+    },
+    {
+      "id": "L2-F093",
+      "acervo": 2,
+      "nome_original": "20261128_083136.jpg",
+      "foto": "fotos/L2-F093.jpg",
+      "miniatura": "miniaturas/L2-F093.jpg",
+      "data_registro": "2026-11-28T08:31:36-03:00"
+    },
+    {
+      "id": "L3-F001",
+      "acervo": 3,
+      "nome_original": "20261128_083153.jpg",
+      "foto": "fotos/L3-F001.jpg",
+      "miniatura": "miniaturas/L3-F001.jpg",
+      "data_registro": "2026-11-28T08:31:53-03:00"
+    },
+    {
+      "id": "L3-F003",
+      "acervo": 3,
+      "nome_original": "20261128_084032.jpg",
+      "foto": "fotos/L3-F003.jpg",
+      "miniatura": "miniaturas/L3-F003.jpg",
+      "data_registro": "2026-11-28T08:40:32-03:00"
+    },
+    {
+      "id": "L3-F004",
+      "acervo": 3,
+      "nome_original": "20261128_084046.jpg",
+      "foto": "fotos/L3-F004.jpg",
+      "miniatura": "miniaturas/L3-F004.jpg",
+      "data_registro": "2026-11-28T08:40:46-03:00"
+    },
+    {
+      "id": "L3-F005",
+      "acervo": 3,
+      "nome_original": "20261128_084103.jpg",
+      "foto": "fotos/L3-F005.jpg",
+      "miniatura": "miniaturas/L3-F005.jpg",
+      "data_registro": "2026-11-28T08:41:03-03:00"
+    },
+    {
+      "id": "L3-F006",
+      "acervo": 3,
+      "nome_original": "20261128_084206.jpg",
+      "foto": "fotos/L3-F006.jpg",
+      "miniatura": "miniaturas/L3-F006.jpg",
+      "data_registro": "2026-11-28T08:42:06-03:00"
+    },
+    {
+      "id": "L3-F007",
+      "acervo": 3,
+      "nome_original": "20261128_084208.jpg",
+      "foto": "fotos/L3-F007.jpg",
+      "miniatura": "miniaturas/L3-F007.jpg",
+      "data_registro": "2026-11-28T08:42:08-03:00"
+    },
+    {
+      "id": "L3-F008",
+      "acervo": 3,
+      "nome_original": "20261128_085239.jpg",
+      "foto": "fotos/L3-F008.jpg",
+      "miniatura": "miniaturas/L3-F008.jpg",
+      "data_registro": "2026-11-28T08:52:39-03:00"
+    },
+    {
+      "id": "L3-F009",
+      "acervo": 3,
+      "nome_original": "20261128_085246.jpg",
+      "foto": "fotos/L3-F009.jpg",
+      "miniatura": "miniaturas/L3-F009.jpg",
+      "data_registro": "2026-11-28T08:52:46-03:00"
+    },
+    {
+      "id": "L3-F010",
+      "acervo": 3,
+      "nome_original": "20261128_085321.jpg",
+      "foto": "fotos/L3-F010.jpg",
+      "miniatura": "miniaturas/L3-F010.jpg",
+      "data_registro": "2026-11-28T08:53:21-03:00"
+    },
+    {
+      "id": "L3-F011",
+      "acervo": 3,
+      "nome_original": "20261128_085403.jpg",
+      "foto": "fotos/L3-F011.jpg",
+      "miniatura": "miniaturas/L3-F011.jpg",
+      "data_registro": "2026-11-28T08:54:03-03:00"
+    },
+    {
+      "id": "L3-F013",
+      "acervo": 3,
+      "nome_original": "20261128_085411.jpg",
+      "foto": "fotos/L3-F013.jpg",
+      "miniatura": "miniaturas/L3-F013.jpg",
+      "data_registro": "2026-11-28T08:54:11-03:00"
+    },
+    {
+      "id": "L3-F014",
+      "acervo": 3,
+      "nome_original": "20261128_090249.jpg",
+      "foto": "fotos/L3-F014.jpg",
+      "miniatura": "miniaturas/L3-F014.jpg",
+      "data_registro": "2026-11-28T09:02:49-03:00"
+    },
+    {
+      "id": "L3-F015",
+      "acervo": 3,
+      "nome_original": "20261128_090302.jpg",
+      "foto": "fotos/L3-F015.jpg",
+      "miniatura": "miniaturas/L3-F015.jpg",
+      "data_registro": "2026-11-28T09:03:02-03:00"
+    },
+    {
+      "id": "L3-F016",
+      "acervo": 3,
+      "nome_original": "20261128_090305.jpg",
+      "foto": "fotos/L3-F016.jpg",
+      "miniatura": "miniaturas/L3-F016.jpg",
+      "data_registro": "2026-11-28T09:03:05-03:00"
+    },
+    {
+      "id": "L3-F017",
+      "acervo": 3,
+      "nome_original": "20261128_090321.jpg",
+      "foto": "fotos/L3-F017.jpg",
+      "miniatura": "miniaturas/L3-F017.jpg",
+      "data_registro": "2026-11-28T09:03:21-03:00"
+    },
+    {
+      "id": "L3-F018",
+      "acervo": 3,
+      "nome_original": "20261128_090322.jpg",
+      "foto": "fotos/L3-F018.jpg",
+      "miniatura": "miniaturas/L3-F018.jpg",
+      "data_registro": "2026-11-28T09:03:22-03:00"
+    },
+    {
+      "id": "L3-F019",
+      "acervo": 3,
+      "nome_original": "20261128_090414.jpg",
+      "foto": "fotos/L3-F019.jpg",
+      "miniatura": "miniaturas/L3-F019.jpg",
+      "data_registro": "2026-11-28T09:04:14-03:00"
+    },
+    {
+      "id": "L3-F020",
+      "acervo": 3,
+      "nome_original": "20261128_090435.jpg",
+      "foto": "fotos/L3-F020.jpg",
+      "miniatura": "miniaturas/L3-F020.jpg",
+      "data_registro": "2026-11-28T09:04:35-03:00"
+    },
+    {
+      "id": "L3-F021",
+      "acervo": 3,
+      "nome_original": "20261128_090445.jpg",
+      "foto": "fotos/L3-F021.jpg",
+      "miniatura": "miniaturas/L3-F021.jpg",
+      "data_registro": "2026-11-28T09:04:45-03:00"
+    },
+    {
+      "id": "L3-F022",
+      "acervo": 3,
+      "nome_original": "20261128_092103.jpg",
+      "foto": "fotos/L3-F022.jpg",
+      "miniatura": "miniaturas/L3-F022.jpg",
+      "data_registro": "2026-11-28T09:21:03-03:00"
+    },
+    {
+      "id": "L3-F023",
+      "acervo": 3,
+      "nome_original": "20261128_092313.jpg",
+      "foto": "fotos/L3-F023.jpg",
+      "miniatura": "miniaturas/L3-F023.jpg",
+      "data_registro": "2026-11-28T09:23:13-03:00"
+    },
+    {
+      "id": "L3-F024",
+      "acervo": 3,
+      "nome_original": "20261128_092338.jpg",
+      "foto": "fotos/L3-F024.jpg",
+      "miniatura": "miniaturas/L3-F024.jpg",
+      "data_registro": "2026-11-28T09:23:38-03:00"
+    },
+    {
+      "id": "L3-F025",
+      "acervo": 3,
+      "nome_original": "20261128_092352.jpg",
+      "foto": "fotos/L3-F025.jpg",
+      "miniatura": "miniaturas/L3-F025.jpg",
+      "data_registro": "2026-11-28T09:23:52-03:00"
+    },
+    {
+      "id": "L3-F026",
+      "acervo": 3,
+      "nome_original": "20261128_092402.jpg",
+      "foto": "fotos/L3-F026.jpg",
+      "miniatura": "miniaturas/L3-F026.jpg",
+      "data_registro": "2026-11-28T09:24:02-03:00"
+    },
+    {
+      "id": "L3-F028",
+      "acervo": 3,
+      "nome_original": "20261128_092453.jpg",
+      "foto": "fotos/L3-F028.jpg",
+      "miniatura": "miniaturas/L3-F028.jpg",
+      "data_registro": "2026-11-28T09:24:53-03:00"
+    },
+    {
+      "id": "L3-F029",
+      "acervo": 3,
+      "nome_original": "20261128_092510.jpg",
+      "foto": "fotos/L3-F029.jpg",
+      "miniatura": "miniaturas/L3-F029.jpg",
+      "data_registro": "2026-11-28T09:25:10-03:00"
+    },
+    {
+      "id": "L3-F031",
+      "acervo": 3,
+      "nome_original": "20261128_092523.jpg",
+      "foto": "fotos/L3-F031.jpg",
+      "miniatura": "miniaturas/L3-F031.jpg",
+      "data_registro": "2026-11-28T09:25:23-03:00"
+    },
+    {
+      "id": "L3-F032",
+      "acervo": 3,
+      "nome_original": "20261128_092525.jpg",
+      "foto": "fotos/L3-F032.jpg",
+      "miniatura": "miniaturas/L3-F032.jpg",
+      "data_registro": "2026-11-28T09:25:25-03:00"
+    },
+    {
+      "id": "L3-F033",
+      "acervo": 3,
+      "nome_original": "20261128_092544.jpg",
+      "foto": "fotos/L3-F033.jpg",
+      "miniatura": "miniaturas/L3-F033.jpg",
+      "data_registro": "2026-11-28T09:25:44-03:00"
+    },
+    {
+      "id": "L3-F034",
+      "acervo": 3,
+      "nome_original": "20261128_092606.jpg",
+      "foto": "fotos/L3-F034.jpg",
+      "miniatura": "miniaturas/L3-F034.jpg",
+      "data_registro": "2026-11-28T09:26:06-03:00"
+    },
+    {
+      "id": "L3-F035",
+      "acervo": 3,
+      "nome_original": "20261128_092615.jpg",
+      "foto": "fotos/L3-F035.jpg",
+      "miniatura": "miniaturas/L3-F035.jpg",
+      "data_registro": "2026-11-28T09:26:15-03:00"
+    },
+    {
+      "id": "L3-F036",
+      "acervo": 3,
+      "nome_original": "20261128_094225.jpg",
+      "foto": "fotos/L3-F036.jpg",
+      "miniatura": "miniaturas/L3-F036.jpg",
+      "data_registro": "2026-11-28T09:42:25-03:00"
+    },
+    {
+      "id": "L3-F037",
+      "acervo": 3,
+      "nome_original": "20261128_094249.jpg",
+      "foto": "fotos/L3-F037.jpg",
+      "miniatura": "miniaturas/L3-F037.jpg",
+      "data_registro": "2026-11-28T09:42:49-03:00"
+    },
+    {
+      "id": "L3-F038",
+      "acervo": 3,
+      "nome_original": "20261128_094250.jpg",
+      "foto": "fotos/L3-F038.jpg",
+      "miniatura": "miniaturas/L3-F038.jpg",
+      "data_registro": "2026-11-28T09:42:50-03:00"
+    },
+    {
+      "id": "L3-F039",
+      "acervo": 3,
+      "nome_original": "20261128_094340.jpg",
+      "foto": "fotos/L3-F039.jpg",
+      "miniatura": "miniaturas/L3-F039.jpg",
+      "data_registro": "2026-11-28T09:43:40-03:00"
+    },
+    {
+      "id": "L3-F040",
+      "acervo": 3,
+      "nome_original": "20261128_094344.jpg",
+      "foto": "fotos/L3-F040.jpg",
+      "miniatura": "miniaturas/L3-F040.jpg",
+      "data_registro": "2026-11-28T09:43:44-03:00"
+    },
+    {
+      "id": "L3-F041",
+      "acervo": 3,
+      "nome_original": "20261128_094456.jpg",
+      "foto": "fotos/L3-F041.jpg",
+      "miniatura": "miniaturas/L3-F041.jpg",
+      "data_registro": "2026-11-28T09:44:56-03:00"
+    },
+    {
+      "id": "L3-F042",
+      "acervo": 3,
+      "nome_original": "20261128_094459.jpg",
+      "foto": "fotos/L3-F042.jpg",
+      "miniatura": "miniaturas/L3-F042.jpg",
+      "data_registro": "2026-11-28T09:44:59-03:00"
+    },
+    {
+      "id": "L3-F043",
+      "acervo": 3,
+      "nome_original": "20261128_094503.jpg",
+      "foto": "fotos/L3-F043.jpg",
+      "miniatura": "miniaturas/L3-F043.jpg",
+      "data_registro": "2026-11-28T09:45:03-03:00"
+    },
+    {
+      "id": "L3-F044",
+      "acervo": 3,
+      "nome_original": "20261128_094507.jpg",
+      "foto": "fotos/L3-F044.jpg",
+      "miniatura": "miniaturas/L3-F044.jpg",
+      "data_registro": "2026-11-28T09:45:07-03:00"
+    },
+    {
+      "id": "L3-F045",
+      "acervo": 3,
+      "nome_original": "20261128_094738.jpg",
+      "foto": "fotos/L3-F045.jpg",
+      "miniatura": "miniaturas/L3-F045.jpg",
+      "data_registro": "2026-11-28T09:47:38-03:00"
+    },
+    {
+      "id": "L3-F046",
+      "acervo": 3,
+      "nome_original": "20261128_094748.jpg",
+      "foto": "fotos/L3-F046.jpg",
+      "miniatura": "miniaturas/L3-F046.jpg",
+      "data_registro": "2026-11-28T09:47:48-03:00"
+    },
+    {
+      "id": "L3-F047",
+      "acervo": 3,
+      "nome_original": "20261128_094750.jpg",
+      "foto": "fotos/L3-F047.jpg",
+      "miniatura": "miniaturas/L3-F047.jpg",
+      "data_registro": "2026-11-28T09:47:50-03:00"
+    },
+    {
+      "id": "L3-F048",
+      "acervo": 3,
+      "nome_original": "20261128_094841.jpg",
+      "foto": "fotos/L3-F048.jpg",
+      "miniatura": "miniaturas/L3-F048.jpg",
+      "data_registro": "2026-11-28T09:48:41-03:00"
+    },
+    {
+      "id": "L3-F049",
+      "acervo": 3,
+      "nome_original": "20261128_095001.jpg",
+      "foto": "fotos/L3-F049.jpg",
+      "miniatura": "miniaturas/L3-F049.jpg",
+      "data_registro": "2026-11-28T09:50:01-03:00"
+    },
+    {
+      "id": "L3-F050",
+      "acervo": 3,
+      "nome_original": "20261128_095020.jpg",
+      "foto": "fotos/L3-F050.jpg",
+      "miniatura": "miniaturas/L3-F050.jpg",
+      "data_registro": "2026-11-28T09:50:20-03:00"
+    },
+    {
+      "id": "L3-F051",
+      "acervo": 3,
+      "nome_original": "20261128_095132.jpg",
+      "foto": "fotos/L3-F051.jpg",
+      "miniatura": "miniaturas/L3-F051.jpg",
+      "data_registro": "2026-11-28T09:51:32-03:00"
+    },
+    {
+      "id": "L3-F053",
+      "acervo": 3,
+      "nome_original": "20261128_095139.jpg",
+      "foto": "fotos/L3-F053.jpg",
+      "miniatura": "miniaturas/L3-F053.jpg",
+      "data_registro": "2026-11-28T09:51:39-03:00"
+    },
+    {
+      "id": "L3-F054",
+      "acervo": 3,
+      "nome_original": "20261128_095319.jpg",
+      "foto": "fotos/L3-F054.jpg",
+      "miniatura": "miniaturas/L3-F054.jpg",
+      "data_registro": "2026-11-28T09:53:19-03:00"
+    },
+    {
+      "id": "L3-F055",
+      "acervo": 3,
+      "nome_original": "20261128_095335.jpg",
+      "foto": "fotos/L3-F055.jpg",
+      "miniatura": "miniaturas/L3-F055.jpg",
+      "data_registro": "2026-11-28T09:53:35-03:00"
+    },
+    {
+      "id": "L3-F056",
+      "acervo": 3,
+      "nome_original": "20261128_095341.jpg",
+      "foto": "fotos/L3-F056.jpg",
+      "miniatura": "miniaturas/L3-F056.jpg",
+      "data_registro": "2026-11-28T09:53:41-03:00"
+    },
+    {
+      "id": "L3-F057",
+      "acervo": 3,
+      "nome_original": "20261128_095349.jpg",
+      "foto": "fotos/L3-F057.jpg",
+      "miniatura": "miniaturas/L3-F057.jpg",
+      "data_registro": "2026-11-28T09:53:49-03:00"
+    },
+    {
+      "id": "L3-F058",
+      "acervo": 3,
+      "nome_original": "20261128_095357.jpg",
+      "foto": "fotos/L3-F058.jpg",
+      "miniatura": "miniaturas/L3-F058.jpg",
+      "data_registro": "2026-11-28T09:53:57-03:00"
+    },
+    {
+      "id": "L3-F059",
+      "acervo": 3,
+      "nome_original": "20261128_095401.jpg",
+      "foto": "fotos/L3-F059.jpg",
+      "miniatura": "miniaturas/L3-F059.jpg",
+      "data_registro": "2026-11-28T09:54:01-03:00"
+    },
+    {
+      "id": "L3-F061",
+      "acervo": 3,
+      "nome_original": "20261128_095407.jpg",
+      "foto": "fotos/L3-F061.jpg",
+      "miniatura": "miniaturas/L3-F061.jpg",
+      "data_registro": "2026-11-28T09:54:07-03:00"
+    },
+    {
+      "id": "L3-F062",
+      "acervo": 3,
+      "nome_original": "20261128_095610.jpg",
+      "foto": "fotos/L3-F062.jpg",
+      "miniatura": "miniaturas/L3-F062.jpg",
+      "data_registro": "2026-11-28T09:56:10-03:00"
+    },
+    {
+      "id": "L3-F063",
+      "acervo": 3,
+      "nome_original": "20261128_095612.jpg",
+      "foto": "fotos/L3-F063.jpg",
+      "miniatura": "miniaturas/L3-F063.jpg",
+      "data_registro": "2026-11-28T09:56:12-03:00"
+    },
+    {
+      "id": "L3-F064",
+      "acervo": 3,
+      "nome_original": "20261128_100627.jpg",
+      "foto": "fotos/L3-F064.jpg",
+      "miniatura": "miniaturas/L3-F064.jpg",
+      "data_registro": "2026-11-28T10:06:27-03:00"
+    },
+    {
+      "id": "L3-F065",
+      "acervo": 3,
+      "nome_original": "20261128_100632.jpg",
+      "foto": "fotos/L3-F065.jpg",
+      "miniatura": "miniaturas/L3-F065.jpg",
+      "data_registro": "2026-11-28T10:06:32-03:00"
+    },
+    {
+      "id": "L3-F066",
+      "acervo": 3,
+      "nome_original": "20261128_100720.jpg",
+      "foto": "fotos/L3-F066.jpg",
+      "miniatura": "miniaturas/L3-F066.jpg",
+      "data_registro": "2026-11-28T10:07:20-03:00"
+    },
+    {
+      "id": "L3-F067",
+      "acervo": 3,
+      "nome_original": "20261128_100724.jpg",
+      "foto": "fotos/L3-F067.jpg",
+      "miniatura": "miniaturas/L3-F067.jpg",
+      "data_registro": "2026-11-28T10:07:24-03:00"
+    },
+    {
+      "id": "L3-F068",
+      "acervo": 3,
+      "nome_original": "20261128_100744.jpg",
+      "foto": "fotos/L3-F068.jpg",
+      "miniatura": "miniaturas/L3-F068.jpg",
+      "data_registro": "2026-11-28T10:07:44-03:00"
+    },
+    {
+      "id": "L3-F069",
+      "acervo": 3,
+      "nome_original": "20261128_100758.jpg",
+      "foto": "fotos/L3-F069.jpg",
+      "miniatura": "miniaturas/L3-F069.jpg",
+      "data_registro": "2026-11-28T10:07:58-03:00"
+    },
+    {
+      "id": "L3-F071",
+      "acervo": 3,
+      "nome_original": "20261128_100809.jpg",
+      "foto": "fotos/L3-F071.jpg",
+      "miniatura": "miniaturas/L3-F071.jpg",
+      "data_registro": "2026-11-28T10:08:09-03:00"
+    },
+    {
+      "id": "L3-F073",
+      "acervo": 3,
+      "nome_original": "20261128_100947.jpg",
+      "foto": "fotos/L3-F073.jpg",
+      "miniatura": "miniaturas/L3-F073.jpg",
+      "data_registro": "2026-11-28T10:09:47-03:00"
+    },
+    {
+      "id": "L3-F074",
+      "acervo": 3,
+      "nome_original": "20261128_100959.jpg",
+      "foto": "fotos/L3-F074.jpg",
+      "miniatura": "miniaturas/L3-F074.jpg",
+      "data_registro": "2026-11-28T10:09:59-03:00"
+    },
+    {
+      "id": "L3-F075",
+      "acervo": 3,
+      "nome_original": "20261128_101157.jpg",
+      "foto": "fotos/L3-F075.jpg",
+      "miniatura": "miniaturas/L3-F075.jpg",
+      "data_registro": "2026-11-28T10:11:57-03:00"
+    },
+    {
+      "id": "L3-F076",
+      "acervo": 3,
+      "nome_original": "20261128_101204.jpg",
+      "foto": "fotos/L3-F076.jpg",
+      "miniatura": "miniaturas/L3-F076.jpg",
+      "data_registro": "2026-11-28T10:12:04-03:00"
+    },
+    {
+      "id": "L3-F077",
+      "acervo": 3,
+      "nome_original": "20261128_101219.jpg",
+      "foto": "fotos/L3-F077.jpg",
+      "miniatura": "miniaturas/L3-F077.jpg",
+      "data_registro": "2026-11-28T10:12:19-03:00"
+    },
+    {
+      "id": "L3-F078",
+      "acervo": 3,
+      "nome_original": "20261128_101222.jpg",
+      "foto": "fotos/L3-F078.jpg",
+      "miniatura": "miniaturas/L3-F078.jpg",
+      "data_registro": "2026-11-28T10:12:22-03:00"
+    },
+    {
+      "id": "L3-F079",
+      "acervo": 3,
+      "nome_original": "20261128_101334.jpg",
+      "foto": "fotos/L3-F079.jpg",
+      "miniatura": "miniaturas/L3-F079.jpg",
+      "data_registro": "2026-11-28T10:13:34-03:00"
+    },
+    {
+      "id": "L3-F080",
+      "acervo": 3,
+      "nome_original": "20261128_101338.jpg",
+      "foto": "fotos/L3-F080.jpg",
+      "miniatura": "miniaturas/L3-F080.jpg",
+      "data_registro": "2026-11-28T10:13:38-03:00"
+    },
+    {
+      "id": "L3-F081",
+      "acervo": 3,
+      "nome_original": "20261128_101416.jpg",
+      "foto": "fotos/L3-F081.jpg",
+      "miniatura": "miniaturas/L3-F081.jpg",
+      "data_registro": "2026-11-28T10:14:16-03:00"
+    },
+    {
+      "id": "L3-F082",
+      "acervo": 3,
+      "nome_original": "20261128_102818.jpg",
+      "foto": "fotos/L3-F082.jpg",
+      "miniatura": "miniaturas/L3-F082.jpg",
+      "data_registro": "2026-11-28T10:28:18-03:00"
+    },
+    {
+      "id": "L3-F083",
+      "acervo": 3,
+      "nome_original": "20261128_102827.jpg",
+      "foto": "fotos/L3-F083.jpg",
+      "miniatura": "miniaturas/L3-F083.jpg",
+      "data_registro": "2026-11-28T10:28:27-03:00"
+    },
+    {
+      "id": "L3-F084",
+      "acervo": 3,
+      "nome_original": "20261128_102901.jpg",
+      "foto": "fotos/L3-F084.jpg",
+      "miniatura": "miniaturas/L3-F084.jpg",
+      "data_registro": "2026-11-28T10:29:01-03:00"
+    },
+    {
+      "id": "L3-F085",
+      "acervo": 3,
+      "nome_original": "20261128_103526.jpg",
+      "foto": "fotos/L3-F085.jpg",
+      "miniatura": "miniaturas/L3-F085.jpg",
+      "data_registro": "2026-11-28T10:35:26-03:00"
+    },
+    {
+      "id": "L3-F086",
+      "acervo": 3,
+      "nome_original": "20261128_103730.jpg",
+      "foto": "fotos/L3-F086.jpg",
+      "miniatura": "miniaturas/L3-F086.jpg",
+      "data_registro": "2026-11-28T10:37:30-03:00"
+    },
+    {
+      "id": "L3-F087",
+      "acervo": 3,
+      "nome_original": "20261128_103733.jpg",
+      "foto": "fotos/L3-F087.jpg",
+      "miniatura": "miniaturas/L3-F087.jpg",
+      "data_registro": "2026-11-28T10:37:33-03:00"
+    },
+    {
+      "id": "L3-F088",
+      "acervo": 3,
+      "nome_original": "20261128_103735.jpg",
+      "foto": "fotos/L3-F088.jpg",
+      "miniatura": "miniaturas/L3-F088.jpg",
+      "data_registro": "2026-11-28T10:37:35-03:00"
+    },
+    {
+      "id": "L3-F089",
+      "acervo": 3,
+      "nome_original": "20261128_103737.jpg",
+      "foto": "fotos/L3-F089.jpg",
+      "miniatura": "miniaturas/L3-F089.jpg",
+      "data_registro": "2026-11-28T10:37:37-03:00"
+    },
+    {
+      "id": "L3-F090",
+      "acervo": 3,
+      "nome_original": "20261128_103739.jpg",
+      "foto": "fotos/L3-F090.jpg",
+      "miniatura": "miniaturas/L3-F090.jpg",
+      "data_registro": "2026-11-28T10:37:39-03:00"
+    },
+    {
+      "id": "L3-F091",
+      "acervo": 3,
+      "nome_original": "20261128_110802.jpg",
+      "foto": "fotos/L3-F091.jpg",
+      "miniatura": "miniaturas/L3-F091.jpg",
+      "data_registro": "2026-11-28T11:08:02-03:00"
+    },
+    {
+      "id": "L3-F092",
+      "acervo": 3,
+      "nome_original": "20261128_110805.jpg",
+      "foto": "fotos/L3-F092.jpg",
+      "miniatura": "miniaturas/L3-F092.jpg",
+      "data_registro": "2026-11-28T11:08:05-03:00"
+    },
+    {
+      "id": "L3-F093",
+      "acervo": 3,
+      "nome_original": "20261128_110906.jpg",
+      "foto": "fotos/L3-F093.jpg",
+      "miniatura": "miniaturas/L3-F093.jpg",
+      "data_registro": "2026-11-28T11:09:06-03:00"
+    },
+    {
+      "id": "L3-F094",
+      "acervo": 3,
+      "nome_original": "20261128_111101.jpg",
+      "foto": "fotos/L3-F094.jpg",
+      "miniatura": "miniaturas/L3-F094.jpg",
+      "data_registro": "2026-11-28T11:11:01-03:00"
+    },
+    {
+      "id": "L3-F095",
+      "acervo": 3,
+      "nome_original": "20261128_111103.jpg",
+      "foto": "fotos/L3-F095.jpg",
+      "miniatura": "miniaturas/L3-F095.jpg",
+      "data_registro": "2026-11-28T11:11:03-03:00"
+    },
+    {
+      "id": "L3-F096",
+      "acervo": 3,
+      "nome_original": "20261128_114453.jpg",
+      "foto": "fotos/L3-F096.jpg",
+      "miniatura": "miniaturas/L3-F096.jpg",
+      "data_registro": "2026-11-28T11:44:53-03:00"
+    },
+    {
+      "id": "L3-F097",
+      "acervo": 3,
+      "nome_original": "20261128_114502.jpg",
+      "foto": "fotos/L3-F097.jpg",
+      "miniatura": "miniaturas/L3-F097.jpg",
+      "data_registro": "2026-11-28T11:45:02-03:00"
+    },
+    {
+      "id": "L3-F098",
+      "acervo": 3,
+      "nome_original": "20261128_114505.jpg",
+      "foto": "fotos/L3-F098.jpg",
+      "miniatura": "miniaturas/L3-F098.jpg",
+      "data_registro": "2026-11-28T11:45:05-03:00"
+    },
+    {
+      "id": "L4-F001",
+      "acervo": 4,
+      "nome_original": "20261128_114514.jpg",
+      "foto": "fotos/L4-F001.jpg",
+      "miniatura": "miniaturas/L4-F001.jpg",
+      "data_registro": "2026-11-28T11:45:14-03:00"
+    },
+    {
+      "id": "L4-F002",
+      "acervo": 4,
+      "nome_original": "20261128_114516.jpg",
+      "foto": "fotos/L4-F002.jpg",
+      "miniatura": "miniaturas/L4-F002.jpg",
+      "data_registro": "2026-11-28T11:45:16-03:00"
+    },
+    {
+      "id": "L4-F003",
+      "acervo": 4,
+      "nome_original": "20261128_114552.jpg",
+      "foto": "fotos/L4-F003.jpg",
+      "miniatura": "miniaturas/L4-F003.jpg",
+      "data_registro": "2026-11-28T11:45:52-03:00"
+    },
+    {
+      "id": "L4-F004",
+      "acervo": 4,
+      "nome_original": "20261128_114601.jpg",
+      "foto": "fotos/L4-F004.jpg",
+      "miniatura": "miniaturas/L4-F004.jpg",
+      "data_registro": "2026-11-28T11:46:01-03:00"
+    },
+    {
+      "id": "L4-F005",
+      "acervo": 4,
+      "nome_original": "20261128_114618.jpg",
+      "foto": "fotos/L4-F005.jpg",
+      "miniatura": "miniaturas/L4-F005.jpg",
+      "data_registro": "2026-11-28T11:46:18-03:00"
+    },
+    {
+      "id": "L4-F006",
+      "acervo": 4,
+      "nome_original": "20261128_114622.jpg",
+      "foto": "fotos/L4-F006.jpg",
+      "miniatura": "miniaturas/L4-F006.jpg",
+      "data_registro": "2026-11-28T11:46:22-03:00"
+    },
+    {
+      "id": "L4-F007",
+      "acervo": 4,
+      "nome_original": "20261128_114626.jpg",
+      "foto": "fotos/L4-F007.jpg",
+      "miniatura": "miniaturas/L4-F007.jpg",
+      "data_registro": "2026-11-28T11:46:26-03:00"
+    },
+    {
+      "id": "L4-F009",
+      "acervo": 4,
+      "nome_original": "20261128_114650.jpg",
+      "foto": "fotos/L4-F009.jpg",
+      "miniatura": "miniaturas/L4-F009.jpg",
+      "data_registro": "2026-11-28T11:46:50-03:00"
+    },
+    {
+      "id": "L4-F010",
+      "acervo": 4,
+      "nome_original": "20261128_114652.jpg",
+      "foto": "fotos/L4-F010.jpg",
+      "miniatura": "miniaturas/L4-F010.jpg",
+      "data_registro": "2026-11-28T11:46:52-03:00"
+    },
+    {
+      "id": "L4-F011",
+      "acervo": 4,
+      "nome_original": "20261128_124019.jpg",
+      "foto": "fotos/L4-F011.jpg",
+      "miniatura": "miniaturas/L4-F011.jpg",
+      "data_registro": "2026-11-28T12:40:19-03:00"
+    },
+    {
+      "id": "L4-F012",
+      "acervo": 4,
+      "nome_original": "20261128_124047.jpg",
+      "foto": "fotos/L4-F012.jpg",
+      "miniatura": "miniaturas/L4-F012.jpg",
+      "data_registro": "2026-11-28T12:40:47-03:00"
+    },
+    {
+      "id": "L4-F014",
+      "acervo": 4,
+      "nome_original": "20261128_124103.jpg",
+      "foto": "fotos/L4-F014.jpg",
+      "miniatura": "miniaturas/L4-F014.jpg",
+      "data_registro": "2026-11-28T12:41:03-03:00"
+    },
+    {
+      "id": "L4-F015",
+      "acervo": 4,
+      "nome_original": "20261128_124121.jpg",
+      "foto": "fotos/L4-F015.jpg",
+      "miniatura": "miniaturas/L4-F015.jpg",
+      "data_registro": "2026-11-28T12:41:21-03:00"
+    },
+    {
+      "id": "L4-F016",
+      "acervo": 4,
+      "nome_original": "20261128_124124.jpg",
+      "foto": "fotos/L4-F016.jpg",
+      "miniatura": "miniaturas/L4-F016.jpg",
+      "data_registro": "2026-11-28T12:41:24-03:00"
+    },
+    {
+      "id": "L4-F017",
+      "acervo": 4,
+      "nome_original": "20261128_124140.jpg",
+      "foto": "fotos/L4-F017.jpg",
+      "miniatura": "miniaturas/L4-F017.jpg",
+      "data_registro": "2026-11-28T12:41:40-03:00"
+    },
+    {
+      "id": "L4-F018",
+      "acervo": 4,
+      "nome_original": "20261128_124230.jpg",
+      "foto": "fotos/L4-F018.jpg",
+      "miniatura": "miniaturas/L4-F018.jpg",
+      "data_registro": "2026-11-28T12:42:30-03:00"
+    },
+    {
+      "id": "L4-F019",
+      "acervo": 4,
+      "nome_original": "20261128_124231.jpg",
+      "foto": "fotos/L4-F019.jpg",
+      "miniatura": "miniaturas/L4-F019.jpg",
+      "data_registro": "2026-11-28T12:42:31-03:00"
+    },
+    {
+      "id": "L4-F020",
+      "acervo": 4,
+      "nome_original": "20261128_124242.jpg",
+      "foto": "fotos/L4-F020.jpg",
+      "miniatura": "miniaturas/L4-F020.jpg",
+      "data_registro": "2026-11-28T12:42:42-03:00"
+    },
+    {
+      "id": "L4-F022",
+      "acervo": 4,
+      "nome_original": "20261128_125150.jpg",
+      "foto": "fotos/L4-F022.jpg",
+      "miniatura": "miniaturas/L4-F022.jpg",
+      "data_registro": "2026-11-28T12:51:50-03:00"
+    },
+    {
+      "id": "L4-F023",
+      "acervo": 4,
+      "nome_original": "20261128_125202.jpg",
+      "foto": "fotos/L4-F023.jpg",
+      "miniatura": "miniaturas/L4-F023.jpg",
+      "data_registro": "2026-11-28T12:52:02-03:00"
+    },
+    {
+      "id": "L4-F024",
+      "acervo": 4,
+      "nome_original": "20261128_125218.jpg",
+      "foto": "fotos/L4-F024.jpg",
+      "miniatura": "miniaturas/L4-F024.jpg",
+      "data_registro": "2026-11-28T12:52:18-03:00"
+    },
+    {
+      "id": "L4-F025",
+      "acervo": 4,
+      "nome_original": "20261128_125726.jpg",
+      "foto": "fotos/L4-F025.jpg",
+      "miniatura": "miniaturas/L4-F025.jpg",
+      "data_registro": "2026-11-28T12:57:26-03:00"
+    },
+    {
+      "id": "L4-F026",
+      "acervo": 4,
+      "nome_original": "20261128_125727.jpg",
+      "foto": "fotos/L4-F026.jpg",
+      "miniatura": "miniaturas/L4-F026.jpg",
+      "data_registro": "2026-11-28T12:57:27-03:00"
+    },
+    {
+      "id": "L4-F028",
+      "acervo": 4,
+      "nome_original": "20261128_125747.jpg",
+      "foto": "fotos/L4-F028.jpg",
+      "miniatura": "miniaturas/L4-F028.jpg",
+      "data_registro": "2026-11-28T12:57:47-03:00"
+    },
+    {
+      "id": "L4-F029",
+      "acervo": 4,
+      "nome_original": "20261128_125903.jpg",
+      "foto": "fotos/L4-F029.jpg",
+      "miniatura": "miniaturas/L4-F029.jpg",
+      "data_registro": "2026-11-28T12:59:03-03:00"
+    },
+    {
+      "id": "L4-F030",
+      "acervo": 4,
+      "nome_original": "20261128_130105.jpg",
+      "foto": "fotos/L4-F030.jpg",
+      "miniatura": "miniaturas/L4-F030.jpg",
+      "data_registro": "2026-11-28T13:01:05-03:00"
+    },
+    {
+      "id": "L4-F031",
+      "acervo": 4,
+      "nome_original": "20261128_130107.jpg",
+      "foto": "fotos/L4-F031.jpg",
+      "miniatura": "miniaturas/L4-F031.jpg",
+      "data_registro": "2026-11-28T13:01:07-03:00"
+    },
+    {
+      "id": "L4-F032",
+      "acervo": 4,
+      "nome_original": "20261128_131800.jpg",
+      "foto": "fotos/L4-F032.jpg",
+      "miniatura": "miniaturas/L4-F032.jpg",
+      "data_registro": "2026-11-28T13:18:00-03:00"
+    },
+    {
+      "id": "L4-F034",
+      "acervo": 4,
+      "nome_original": "20261128_131823.jpg",
+      "foto": "fotos/L4-F034.jpg",
+      "miniatura": "miniaturas/L4-F034.jpg",
+      "data_registro": "2026-11-28T13:18:23-03:00"
+    },
+    {
+      "id": "L4-F035",
+      "acervo": 4,
+      "nome_original": "20261128_131828.jpg",
+      "foto": "fotos/L4-F035.jpg",
+      "miniatura": "miniaturas/L4-F035.jpg",
+      "data_registro": "2026-11-28T13:18:28-03:00"
+    },
+    {
+      "id": "L4-F036",
+      "acervo": 4,
+      "nome_original": "20261128_131850.jpg",
+      "foto": "fotos/L4-F036.jpg",
+      "miniatura": "miniaturas/L4-F036.jpg",
+      "data_registro": "2026-11-28T13:18:50-03:00"
+    },
+    {
+      "id": "L4-F037",
+      "acervo": 4,
+      "nome_original": "67839514-7bcc-41a6-9722-ff5b7cfbfcab.jpeg",
+      "foto": "fotos/L4-F037.jpg",
+      "miniatura": "miniaturas/L4-F037.jpg",
+      "data_registro": "2026-11-27T15:33:39-03:00"
+    },
+    {
+      "id": "L4-F038",
+      "acervo": 4,
+      "nome_original": "73485476-fee0-4399-b0d2-d14228a20056.jpeg",
+      "foto": "fotos/L4-F038.jpg",
+      "miniatura": "miniaturas/L4-F038.jpg",
+      "data_registro": "2026-11-30T15:43:08-03:00"
+    },
+    {
+      "id": "L4-F039",
+      "acervo": 4,
+      "nome_original": "83763593-b300-4595-a3f5-6ee6ed3be718.jpeg",
+      "foto": "fotos/L4-F039.jpg",
+      "miniatura": "miniaturas/L4-F039.jpg",
+      "data_registro": "2026-11-30T15:43:18-03:00"
+    },
+    {
+      "id": "L4-F040",
+      "acervo": 4,
+      "nome_original": "IMG_0901.jpeg",
+      "foto": "fotos/L4-F040.jpg",
+      "miniatura": "miniaturas/L4-F040.jpg",
+      "data_registro": "2026-11-27T09:01:59-03:00"
+    },
+    {
+      "id": "L4-F041",
+      "acervo": 4,
+      "nome_original": "IMG_0902.jpeg",
+      "foto": "fotos/L4-F041.jpg",
+      "miniatura": "miniaturas/L4-F041.jpg",
+      "data_registro": "2026-11-27T09:02:07-03:00"
+    },
+    {
+      "id": "L4-F042",
+      "acervo": 4,
+      "nome_original": "IMG_0903.jpeg",
+      "foto": "fotos/L4-F042.jpg",
+      "miniatura": "miniaturas/L4-F042.jpg",
+      "data_registro": "2026-11-27T09:02:11-03:00"
+    },
+    {
+      "id": "L4-F043",
+      "acervo": 4,
+      "nome_original": "IMG_0904.jpeg",
+      "foto": "fotos/L4-F043.jpg",
+      "miniatura": "miniaturas/L4-F043.jpg",
+      "data_registro": "2026-11-27T10:19:21-03:00"
+    },
+    {
+      "id": "L4-F044",
+      "acervo": 4,
+      "nome_original": "IMG_0905.jpeg",
+      "foto": "fotos/L4-F044.jpg",
+      "miniatura": "miniaturas/L4-F044.jpg",
+      "data_registro": "2026-11-27T10:19:38-03:00"
+    },
+    {
+      "id": "L4-F045",
+      "acervo": 4,
+      "nome_original": "IMG_0906.jpeg",
+      "foto": "fotos/L4-F045.jpg",
+      "miniatura": "miniaturas/L4-F045.jpg",
+      "data_registro": "2026-11-27T10:19:43-03:00"
+    },
+    {
+      "id": "L4-F046",
+      "acervo": 4,
+      "nome_original": "IMG_0907.jpeg",
+      "foto": "fotos/L4-F046.jpg",
+      "miniatura": "miniaturas/L4-F046.jpg",
+      "data_registro": "2026-11-27T10:19:47-03:00"
+    },
+    {
+      "id": "L4-F047",
+      "acervo": 4,
+      "nome_original": "IMG_0911.jpeg",
+      "foto": "fotos/L4-F047.jpg",
+      "miniatura": "miniaturas/L4-F047.jpg",
+      "data_registro": "2026-11-27T11:02:37-03:00"
+    },
+    {
+      "id": "L4-F048",
+      "acervo": 4,
+      "nome_original": "IMG_0912.jpeg",
+      "foto": "fotos/L4-F048.jpg",
+      "miniatura": "miniaturas/L4-F048.jpg",
+      "data_registro": "2026-11-27T11:02:44-03:00"
+    },
+    {
+      "id": "L4-F049",
+      "acervo": 4,
+      "nome_original": "IMG_0913.jpeg",
+      "foto": "fotos/L4-F049.jpg",
+      "miniatura": "miniaturas/L4-F049.jpg",
+      "data_registro": "2026-11-27T11:02:44-03:00"
+    },
+    {
+      "id": "L4-F050",
+      "acervo": 4,
+      "nome_original": "IMG_0914.jpeg",
+      "foto": "fotos/L4-F050.jpg",
+      "miniatura": "miniaturas/L4-F050.jpg",
+      "data_registro": "2026-11-27T11:16:15-03:00"
+    },
+    {
+      "id": "L4-F051",
+      "acervo": 4,
+      "nome_original": "IMG_0915.jpeg",
+      "foto": "fotos/L4-F051.jpg",
+      "miniatura": "miniaturas/L4-F051.jpg",
+      "data_registro": "2026-11-27T11:16:18-03:00"
+    },
+    {
+      "id": "L4-F052",
+      "acervo": 4,
+      "nome_original": "IMG_0916.jpeg",
+      "foto": "fotos/L4-F052.jpg",
+      "miniatura": "miniaturas/L4-F052.jpg",
+      "data_registro": "2026-11-27T11:16:20-03:00"
+    },
+    {
+      "id": "L4-F053",
+      "acervo": 4,
+      "nome_original": "IMG_0917.jpeg",
+      "foto": "fotos/L4-F053.jpg",
+      "miniatura": "miniaturas/L4-F053.jpg",
+      "data_registro": "2026-11-27T14:36:01-03:00"
+    },
+    {
+      "id": "L4-F054",
+      "acervo": 4,
+      "nome_original": "IMG_0918.jpeg",
+      "foto": "fotos/L4-F054.jpg",
+      "miniatura": "miniaturas/L4-F054.jpg",
+      "data_registro": "2026-11-27T14:36:02-03:00"
+    },
+    {
+      "id": "L4-F055",
+      "acervo": 4,
+      "nome_original": "IMG_0919.jpeg",
+      "foto": "fotos/L4-F055.jpg",
+      "miniatura": "miniaturas/L4-F055.jpg",
+      "data_registro": "2026-11-27T14:36:03-03:00"
+    },
+    {
+      "id": "L4-F056",
+      "acervo": 4,
+      "nome_original": "IMG_0920.jpeg",
+      "foto": "fotos/L4-F056.jpg",
+      "miniatura": "miniaturas/L4-F056.jpg",
+      "data_registro": "2026-11-27T14:36:09-03:00"
+    },
+    {
+      "id": "L4-F057",
+      "acervo": 4,
+      "nome_original": "IMG_0921.jpeg",
+      "foto": "fotos/L4-F057.jpg",
+      "miniatura": "miniaturas/L4-F057.jpg",
+      "data_registro": "2026-11-27T14:36:10-03:00"
+    },
+    {
+      "id": "L4-F058",
+      "acervo": 4,
+      "nome_original": "IMG_0922.jpeg",
+      "foto": "fotos/L4-F058.jpg",
+      "miniatura": "miniaturas/L4-F058.jpg",
+      "data_registro": "2026-11-27T14:52:12-03:00"
+    },
+    {
+      "id": "L4-F060",
+      "acervo": 4,
+      "nome_original": "IMG_0924.jpeg",
+      "foto": "fotos/L4-F060.jpg",
+      "miniatura": "miniaturas/L4-F060.jpg",
+      "data_registro": "2026-11-27T14:52:19-03:00"
+    },
+    {
+      "id": "L4-F061",
+      "acervo": 4,
+      "nome_original": "IMG_0925.jpeg",
+      "foto": "fotos/L4-F061.jpg",
+      "miniatura": "miniaturas/L4-F061.jpg",
+      "data_registro": "2026-11-27T14:52:24-03:00"
+    },
+    {
+      "id": "L4-F062",
+      "acervo": 4,
+      "nome_original": "IMG_0926.jpeg",
+      "foto": "fotos/L4-F062.jpg",
+      "miniatura": "miniaturas/L4-F062.jpg",
+      "data_registro": "2026-11-27T14:52:42-03:00"
+    },
+    {
+      "id": "L4-F064",
+      "acervo": 4,
+      "nome_original": "IMG_0928.jpeg",
+      "foto": "fotos/L4-F064.jpg",
+      "miniatura": "miniaturas/L4-F064.jpg",
+      "data_registro": "2026-11-27T14:52:52-03:00"
+    },
+    {
+      "id": "L4-F065",
+      "acervo": 4,
+      "nome_original": "IMG_0932.jpeg",
+      "foto": "fotos/L4-F065.jpg",
+      "miniatura": "miniaturas/L4-F065.jpg",
+      "data_registro": "2026-11-27T15:32:22-03:00"
+    },
+    {
+      "id": "L4-F066",
+      "acervo": 4,
+      "nome_original": "IMG_0933.jpeg",
+      "foto": "fotos/L4-F066.jpg",
+      "miniatura": "miniaturas/L4-F066.jpg",
+      "data_registro": "2026-11-27T15:32:24-03:00"
+    },
+    {
+      "id": "L4-F067",
+      "acervo": 4,
+      "nome_original": "IMG_0934.jpeg",
+      "foto": "fotos/L4-F067.jpg",
+      "miniatura": "miniaturas/L4-F067.jpg",
+      "data_registro": "2026-11-27T15:32:29-03:00"
+    },
+    {
+      "id": "L4-F068",
+      "acervo": 4,
+      "nome_original": "IMG_0935.jpeg",
+      "foto": "fotos/L4-F068.jpg",
+      "miniatura": "miniaturas/L4-F068.jpg",
+      "data_registro": "2026-11-27T15:32:42-03:00"
+    },
+    {
+      "id": "L4-F069",
+      "acervo": 4,
+      "nome_original": "IMG_0936.jpeg",
+      "foto": "fotos/L4-F069.jpg",
+      "miniatura": "miniaturas/L4-F069.jpg",
+      "data_registro": "2026-11-27T15:32:46-03:00"
+    },
+    {
+      "id": "L4-F070",
+      "acervo": 4,
+      "nome_original": "IMG_0937.jpeg",
+      "foto": "fotos/L4-F070.jpg",
+      "miniatura": "miniaturas/L4-F070.jpg",
+      "data_registro": "2026-11-27T15:33:03-03:00"
+    },
+    {
+      "id": "L4-F071",
+      "acervo": 4,
+      "nome_original": "IMG_0938.jpeg",
+      "foto": "fotos/L4-F071.jpg",
+      "miniatura": "miniaturas/L4-F071.jpg",
+      "data_registro": "2026-11-27T15:33:05-03:00"
+    },
+    {
+      "id": "L4-F072",
+      "acervo": 4,
+      "nome_original": "IMG_0939.jpeg",
+      "foto": "fotos/L4-F072.jpg",
+      "miniatura": "miniaturas/L4-F072.jpg",
+      "data_registro": "2026-11-27T16:12:40-03:00"
+    },
+    {
+      "id": "L4-F074",
+      "acervo": 4,
+      "nome_original": "IMG_0941.jpeg",
+      "foto": "fotos/L4-F074.jpg",
+      "miniatura": "miniaturas/L4-F074.jpg",
+      "data_registro": "2026-11-27T16:12:59-03:00"
+    },
+    {
+      "id": "L4-F075",
+      "acervo": 4,
+      "nome_original": "IMG_0942.jpeg",
+      "foto": "fotos/L4-F075.jpg",
+      "miniatura": "miniaturas/L4-F075.jpg",
+      "data_registro": "2026-11-27T16:13:00-03:00"
+    },
+    {
+      "id": "L4-F076",
+      "acervo": 4,
+      "nome_original": "IMG_0943.jpeg",
+      "foto": "fotos/L4-F076.jpg",
+      "miniatura": "miniaturas/L4-F076.jpg",
+      "data_registro": "2026-11-27T16:13:10-03:00"
+    },
+    {
+      "id": "L4-F077",
+      "acervo": 4,
+      "nome_original": "IMG_0944.jpeg",
+      "foto": "fotos/L4-F077.jpg",
+      "miniatura": "miniaturas/L4-F077.jpg",
+      "data_registro": "2026-11-27T16:13:11-03:00"
+    },
+    {
+      "id": "L4-F078",
+      "acervo": 4,
+      "nome_original": "IMG_0945.jpeg",
+      "foto": "fotos/L4-F078.jpg",
+      "miniatura": "miniaturas/L4-F078.jpg",
+      "data_registro": "2026-11-27T16:13:16-03:00"
+    },
+    {
+      "id": "L4-F079",
+      "acervo": 4,
+      "nome_original": "IMG_0946.jpeg",
+      "foto": "fotos/L4-F079.jpg",
+      "miniatura": "miniaturas/L4-F079.jpg",
+      "data_registro": "2026-11-28T08:37:11-03:00"
+    },
+    {
+      "id": "L4-F080",
+      "acervo": 4,
+      "nome_original": "IMG_0947.jpeg",
+      "foto": "fotos/L4-F080.jpg",
+      "miniatura": "miniaturas/L4-F080.jpg",
+      "data_registro": "2026-11-28T08:37:16-03:00"
+    },
+    {
+      "id": "L4-F081",
+      "acervo": 4,
+      "nome_original": "IMG_0948.jpeg",
+      "foto": "fotos/L4-F081.jpg",
+      "miniatura": "miniaturas/L4-F081.jpg",
+      "data_registro": "2026-11-28T08:37:23-03:00"
+    },
+    {
+      "id": "L4-F083",
+      "acervo": 4,
+      "nome_original": "IMG_0950.jpeg",
+      "foto": "fotos/L4-F083.jpg",
+      "miniatura": "miniaturas/L4-F083.jpg",
+      "data_registro": "2026-11-28T08:47:54-03:00"
+    },
+    {
+      "id": "L4-F084",
+      "acervo": 4,
+      "nome_original": "IMG_0952.jpeg",
+      "foto": "fotos/L4-F084.jpg",
+      "miniatura": "miniaturas/L4-F084.jpg",
+      "data_registro": "2026-11-28T09:22:22-03:00"
+    },
+    {
+      "id": "L4-F085",
+      "acervo": 4,
+      "nome_original": "IMG_0953.jpeg",
+      "foto": "fotos/L4-F085.jpg",
+      "miniatura": "miniaturas/L4-F085.jpg",
+      "data_registro": "2026-11-28T09:47:45-03:00"
+    },
+    {
+      "id": "L4-F086",
+      "acervo": 4,
+      "nome_original": "IMG_0954.jpeg",
+      "foto": "fotos/L4-F086.jpg",
+      "miniatura": "miniaturas/L4-F086.jpg",
+      "data_registro": "2026-11-28T09:47:50-03:00"
+    },
+    {
+      "id": "L4-F087",
+      "acervo": 4,
+      "nome_original": "IMG_0955.jpeg",
+      "foto": "fotos/L4-F087.jpg",
+      "miniatura": "miniaturas/L4-F087.jpg",
+      "data_registro": "2026-11-28T09:48:12-03:00"
+    },
+    {
+      "id": "L4-F088",
+      "acervo": 4,
+      "nome_original": "IMG_0956.jpeg",
+      "foto": "fotos/L4-F088.jpg",
+      "miniatura": "miniaturas/L4-F088.jpg",
+      "data_registro": "2026-11-28T09:48:14-03:00"
+    },
+    {
+      "id": "L4-F089",
+      "acervo": 4,
+      "nome_original": "IMG_0959.jpeg",
+      "foto": "fotos/L4-F089.jpg",
+      "miniatura": "miniaturas/L4-F089.jpg",
+      "data_registro": "2026-11-28T11:20:41-03:00"
+    },
+    {
+      "id": "L4-F091",
+      "acervo": 4,
+      "nome_original": "IMG_0961.jpeg",
+      "foto": "fotos/L4-F091.jpg",
+      "miniatura": "miniaturas/L4-F091.jpg",
+      "data_registro": "2026-11-28T11:20:46-03:00"
+    },
+    {
+      "id": "L4-F092",
+      "acervo": 4,
+      "nome_original": "IMG_0962.jpeg",
+      "foto": "fotos/L4-F092.jpg",
+      "miniatura": "miniaturas/L4-F092.jpg",
+      "data_registro": "2026-11-28T11:21:04-03:00"
+    },
+    {
+      "id": "L4-F093",
+      "acervo": 4,
+      "nome_original": "IMG_0963.jpeg",
+      "foto": "fotos/L4-F093.jpg",
+      "miniatura": "miniaturas/L4-F093.jpg",
+      "data_registro": "2026-11-28T11:21:09-03:00"
+    },
+    {
+      "id": "L4-F095",
+      "acervo": 4,
+      "nome_original": "IMG_0965.jpeg",
+      "foto": "fotos/L4-F095.jpg",
+      "miniatura": "miniaturas/L4-F095.jpg",
+      "data_registro": "2026-11-28T11:21:26-03:00"
+    },
+    {
+      "id": "L4-F096",
+      "acervo": 4,
+      "nome_original": "IMG_0966.jpeg",
+      "foto": "fotos/L4-F096.jpg",
+      "miniatura": "miniaturas/L4-F096.jpg",
+      "data_registro": "2026-11-28T12:03:22-03:00"
+    },
+    {
+      "id": "L4-F097",
+      "acervo": 4,
+      "nome_original": "IMG_0968.jpeg",
+      "foto": "fotos/L4-F097.jpg",
+      "miniatura": "miniaturas/L4-F097.jpg",
+      "data_registro": "2026-11-28T12:03:30-03:00"
+    },
+    {
+      "id": "L4-F098",
+      "acervo": 4,
+      "nome_original": "IMG_0969.jpeg",
+      "foto": "fotos/L4-F098.jpg",
+      "miniatura": "miniaturas/L4-F098.jpg",
+      "data_registro": "2026-11-28T12:03:33-03:00"
+    },
+    {
+      "id": "L4-F099",
+      "acervo": 4,
+      "nome_original": "IMG_0971.jpeg",
+      "foto": "fotos/L4-F099.jpg",
+      "miniatura": "miniaturas/L4-F099.jpg",
+      "data_registro": "2026-11-28T12:03:36-03:00"
+    },
+    {
+      "id": "L4-F101",
+      "acervo": 4,
+      "nome_original": "a9731964-da30-49da-9475-94953968cc04.jpeg",
+      "foto": "fotos/L4-F101.jpg",
+      "miniatura": "miniaturas/L4-F101.jpg",
+      "data_registro": "2026-11-27T16:03:45-03:00"
+    },
+    {
+      "id": "L4-F102",
+      "acervo": 4,
+      "nome_original": "a9f8fd42-0039-4264-8744-4f843b9e31d0.jpeg",
+      "foto": "fotos/L4-F102.jpg",
+      "miniatura": "miniaturas/L4-F102.jpg",
+      "data_registro": "2026-11-30T15:42:42-03:00"
+    },
+    {
+      "id": "L4-F103",
+      "acervo": 4,
+      "nome_original": "aedb4762-cb22-4015-a4ea-145bc37954e9.jpeg",
+      "foto": "fotos/L4-F103.jpg",
+      "miniatura": "miniaturas/L4-F103.jpg",
+      "data_registro": "2026-11-29T07:12:23-03:00"
+    },
+    {
+      "id": "L4-F104",
+      "acervo": 4,
+      "nome_original": "be331218-0933-466f-830f-f68c36f22637.jpeg",
+      "foto": "fotos/L4-F104.jpg",
+      "miniatura": "miniaturas/L4-F104.jpg",
+      "data_registro": "2026-11-27T15:33:40-03:00"
+    },
+    {
+      "id": "L4-F105",
+      "acervo": 4,
+      "nome_original": "bf7fe43f-a7a9-497d-9b0e-5a6ef45859d3.jpeg",
+      "foto": "fotos/L4-F105.jpg",
+      "miniatura": "miniaturas/L4-F105.jpg",
+      "data_registro": "2026-11-30T15:43:08-03:00"
+    },
+    {
+      "id": "L4-F106",
+      "acervo": 4,
+      "nome_original": "c1105989-c299-4c6a-b5f7-1b879e2e450f.jpeg",
+      "foto": "fotos/L4-F106.jpg",
+      "miniatura": "miniaturas/L4-F106.jpg",
+      "data_registro": "2026-11-27T12:05:32-03:00"
+    },
+    {
+      "id": "L4-F107",
+      "acervo": 4,
+      "nome_original": "d3381d1f-4f81-4a06-b19d-2923e96cf621.jpeg",
+      "foto": "fotos/L4-F107.jpg",
+      "miniatura": "miniaturas/L4-F107.jpg",
+      "data_registro": "2026-11-30T15:42:41-03:00"
+    },
+    {
+      "id": "L4-F108",
+      "acervo": 4,
+      "nome_original": "d5f2613d-5be5-4e47-b0fa-adff5a19d1ec.jpeg",
+      "foto": "fotos/L4-F108.jpg",
+      "miniatura": "miniaturas/L4-F108.jpg",
+      "data_registro": "2026-11-30T15:42:48-03:00"
+    },
+    {
+      "id": "L4-F109",
+      "acervo": 4,
+      "nome_original": "dbf53fe1-7c3f-4fb6-8841-9d4d5e6210b5.jpeg",
+      "foto": "fotos/L4-F109.jpg",
+      "miniatura": "miniaturas/L4-F109.jpg",
+      "data_registro": "2026-11-30T15:42:48-03:00"
+    },
+    {
+      "id": "L4-F110",
+      "acervo": 4,
+      "nome_original": "e5befa1e-941a-476e-aaf9-8ed715534f78.jpeg",
+      "foto": "fotos/L4-F110.jpg",
+      "miniatura": "miniaturas/L4-F110.jpg",
+      "data_registro": "2026-11-30T15:43:32-03:00"
+    },
+    {
+      "id": "L4-F112",
+      "acervo": 4,
+      "nome_original": "e7b13c69-7c31-4e1a-97dd-39b5f5d0188c.jpeg",
+      "foto": "fotos/L4-F112.jpg",
+      "miniatura": "miniaturas/L4-F112.jpg",
+      "data_registro": "2026-11-27T15:33:38-03:00"
+    },
+    {
+      "id": "L4-F113",
+      "acervo": 4,
+      "nome_original": "e865d8ad-a0fe-4420-8c97-a62c4fff1ac7.jpeg",
+      "foto": "fotos/L4-F113.jpg",
+      "miniatura": "miniaturas/L4-F113.jpg",
+      "data_registro": "2026-11-30T15:43:32-03:00"
+    },
+    {
+      "id": "L4-F114",
+      "acervo": 4,
+      "nome_original": "f0946577-1fc4-4662-a4ee-f012f5b3e24e.jpeg",
+      "foto": "fotos/L4-F114.jpg",
+      "miniatura": "miniaturas/L4-F114.jpg",
+      "data_registro": "2026-11-27T15:33:39-03:00"
+    },
+    {
+      "id": "L4-F115",
+      "acervo": 4,
+      "nome_original": "f682c3c2-9ffb-4222-b966-e632b2852c13.jpeg",
+      "foto": "fotos/L4-F115.jpg",
+      "miniatura": "miniaturas/L4-F115.jpg",
+      "data_registro": "2026-11-30T15:43:09-03:00"
+    },
+    {
+      "id": "L4-F116",
+      "acervo": 4,
+      "nome_original": "f7ec27a0-9b3c-43ce-997a-328c2e20a239.jpeg",
+      "foto": "fotos/L4-F116.jpg",
+      "miniatura": "miniaturas/L4-F116.jpg",
+      "data_registro": "2026-11-30T15:42:45-03:00"
+    },
+    {
+      "id": "L4-F117",
+      "acervo": 4,
+      "nome_original": "fa95991b-ef73-4ac3-aaa7-e4508fa94420.jpeg",
+      "foto": "fotos/L4-F117.jpg",
+      "miniatura": "miniaturas/L4-F117.jpg",
+      "data_registro": "2026-11-27T19:11:46-03:00"
+    },
+    {
+      "id": "L4-F119",
+      "acervo": 4,
+      "nome_original": "fc25a8e7-35ba-45d5-9d14-e70478a7820a.jpeg",
+      "foto": "fotos/L4-F119.jpg",
+      "miniatura": "miniaturas/L4-F119.jpg",
+      "data_registro": "2026-11-27T08:50:19-03:00"
+    },
+    {
+      "id": "L4-F120",
+      "acervo": 4,
+      "nome_original": "fc371015-30fc-4ba9-83ae-567e94f22a3c.jpeg",
+      "foto": "fotos/L4-F120.jpg",
+      "miniatura": "miniaturas/L4-F120.jpg",
+      "data_registro": "2026-11-27T15:33:39-03:00"
+    },
+    {
+      "id": "L4-F121",
+      "acervo": 4,
+      "nome_original": "fd7780be-aed4-458f-9601-e153ed53e213.jpeg",
+      "foto": "fotos/L4-F121.jpg",
+      "miniatura": "miniaturas/L4-F121.jpg",
+      "data_registro": "2026-11-30T15:43:40-03:00"
+    }
+  ]
+}

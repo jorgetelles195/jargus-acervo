@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria oficial | XX JARGUS 2026</title>
+<style>
+:root{color-scheme:light;--ink:#152c34;--muted:#4f6266;--accent:#165f53;--paper:#f5f5ef;--line:#cad6d0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+header{background:#14353b;color:white}
+.hero,main{width:min(1180px,calc(100% - 2rem));margin:auto}
+.hero{padding:clamp(1.5rem,5vw,4rem) 0;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(1rem,5vw,4rem)}
+.hero p{margin:0 0 .45rem;color:#bde6d6;font-weight:650;letter-spacing:.08em}
+h1{font:normal clamp(2.6rem,7vw,5.8rem)/1 Georgia,serif;margin:0}
+.hero img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 67%;border-radius:12px}
+main{padding:1.5rem 0 3rem}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;margin-bottom:1rem}
+.toolbar label{display:flex;align-items:center;gap:.6rem;font-weight:650}
+#status{margin:0;color:var(--muted)}
+select,button,.download{font:inherit}
+select{padding:.55rem;background:white;color:var(--ink);border:1px solid var(--line);border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,195px),1fr));gap:.8rem}
+.tile{display:block;width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0;background:#e8eee9;cursor:zoom-in;aspect-ratio:4/3}
+.tile img{display:block;width:100%;height:100%;object-fit:cover}
+.tile:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid #1b8d75;outline-offset:3px}
+dialog{width:min(1150px,calc(100% - 1rem));max-height:calc(100dvh - 1rem);padding:.75rem;border:0;border-radius:12px;background:#13262b;color:white}
+dialog::backdrop{background:#081216e8}
+.viewer-head,.viewer-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem .8rem}
+.viewer-head{margin-bottom:.5rem}
+.viewer-foot{margin-top:.5rem}
+.viewer-nav{display:flex;gap:.45rem}
+.viewer-image{display:grid;place-items:center;min-height:4rem;background:#0a181b}
+.viewer-image img{display:block;max-width:100%;max-height:calc(100dvh - 11rem);object-fit:contain}
+.viewer-image p{margin:1rem;text-align:center}
+dialog button,.download{min-height:42px;padding:.45rem .65rem;border:1px solid #829a97;border-radius:7px;background:#203a3f;color:white;cursor:pointer;text-decoration:none}
+dialog button:disabled{opacity:.45;cursor:default}
+body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+@media(max-width:560px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:2.6/1}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hero">
+    <div><p>XX JARGUS 2026</p><h1>Galeria oficial</h1></div>
+    <img src="./miniaturas/L4-F103.jpg" alt="Fotografia coletiva da XX JARGUS 2026" width="400" height="300">
+  </div>
+</header>
+<main>
+  <div class="toolbar">
+    <label>Acervo <select id="filter" disabled><option value="">Todos os acervos</option></select></label>
+    <p id="status" role="status">Carregando fotografias…</p>
+  </div>
+  <div id="grid" class="grid" aria-label="Fotografias"></div>
+  <noscript>Ative o JavaScript para navegar pela galeria.</noscript>
+</main>
+<dialog id="viewer" aria-labelledby="caption">
+  <div class="viewer-head">
+    <strong id="caption" aria-live="polite"></strong>
+    <button id="close" type="button" autofocus>Fechar</button>
+  </div>
+  <div class="viewer-image">
+    <img id="full" alt="">
+    <p id="image-error" hidden>A fotografia ampliada está indisponível.</p>
+  </div>
+  <div class="viewer-foot">
+    <div class="viewer-nav">
+      <button id="prev" type="button">← Anterior</button>
+      <button id="next" type="button">Próxima →</button>
+    </div>
+    <a class="download" id="download" download>Baixar foto</a>
+  </div>
+</dialog>
+<script>
+'use strict';
+const find = id => document.getElementById(id);
+const filter = find('filter');
+const grid = find('grid');
+const status = find('status');
+const viewer = find('viewer');
+const full = find('full');
+let photos = [];
+let visible = [];
+let active = 0;
+let opener = null;
+
+function render() {
+  visible = photos.filter(photo => !filter.value || String(photo.acervo) === filter.value);
+  status.textContent = visible.length === 1 ? '1 fotografia' : `${visible.length} fotografias`;
+  const tiles = document.createDocumentFragment();
+  visible.forEach((photo, index) => {
+    const tile = document.createElement('button');
+    tile.className = 'tile';
+    tile.type = 'button';
+    tile.setAttribute('aria-label', `Ampliar foto ${photo.id}`);
+    const image = document.createElement('img');
+    image.src = photo.miniatura;
+    image.alt = '';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    tile.append(image);
+    tile.addEventListener('click', () => {
+      opener = tile;
+      show(index);
+      viewer.showModal();
+    });
+    tiles.append(tile);
+  });
+  grid.replaceChildren(tiles);
+}
+
+function show(index) {
+  if (index < 0 || index >= visible.length) return;
+  active = index;
+  const photo = visible[index];
+  find('caption').textContent = `${index + 1} de ${visible.length} · ${photo.id}`;
+  full.hidden = false;
+  find('image-error').hidden = true;
+  full.alt = `Fotografia ${photo.id} da XX JARGUS 2026`;
+  full.src = photo.foto;
+  find('download').href = photo.foto;
+  find('download').download = photo.id + '.jpg';
+  find('prev').disabled = index === 0;
+  find('next').disabled = index === visible.length - 1;
+}
+
+full.addEventListener('error', () => {
+  full.hidden = true;
+  find('image-error').hidden = false;
+});
+filter.addEventListener('change', render);
+find('close').addEventListener('click', () => viewer.close());
+find('prev').addEventListener('click', () => show(active - 1));
+find('next').addEventListener('click', () => show(active + 1));
+viewer.addEventListener('close', () => opener?.focus());
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    show(active + (event.key === 'ArrowLeft' ? -1 : 1));
+  }
+});
+
+async function loadGallery() {
+  try {
+    const response = await fetch('./manifest.json');
+    if (!response.ok) throw new Error('manifest.json indisponível');
+    const manifest = await response.json();
+    if (!Array.isArray(manifest.fotografias)) throw new Error('Manifesto inválido');
+    photos = manifest.fotografias;
+    const albums = [...new Set(photos.map(photo => photo.acervo))].sort((a, b) => a - b);
+    albums.forEach(album => filter.add(new Option(`Acervo ${album}`, album)));
+    filter.disabled = false;
+    render();
+  } catch {
+    status.textContent = 'Não foi possível carregar a galeria. Atualize a página para tentar novamente.';
+  }
+}
+loadGallery();
+</script>
+</body>
+</html>
